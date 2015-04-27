@@ -135,3 +135,4 @@ Welcome to the carte wiki!
 * [davidguttman/cssify](https://github.com/davidguttman/cssify)
 * [rack でカレントディレクトリを公開する - tricknotesのぼうけんのしょ](http://tricknotes.hateblo.jp/entry/20110727/p1)
 * [node.js で絶対パスや相対パスを取得する方法 - latest log](http://uupaa.hatenablog.com/entry/2014/06/30/191818)
+* [Bootstrap CSS Animate Loading Icon Button snippet - IX40JtAdD8](http://www.bootply.com/128062)
