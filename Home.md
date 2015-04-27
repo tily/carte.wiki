@@ -38,16 +38,16 @@ Welcome to the carte wiki!
   * ~~PUT している間は name, description の入力フォームを無効化する~~
 * 配布
   * API 部分 (gem)
-    * mongoid.yml の渡し方を検討
-    * いくつかの設定をオプションとして切り出したい
-    * public フォルダを指定できるように
-    * index.html の haml 化
     * フィードで title とか description も必要だな
+    * ~~mongoid.yml の渡し方を検討 → config.ru の中でクラスを上書き~~
+    * いくつかの設定をオプションとして切り出したい
+    * ~~public フォルダを指定できるように~~
+    * ~~index.html の haml 化 → やらない~~
   * UI 部分 (npm or bower)
-    * API と同じリポジトリでいける？
-    * gulp carte で public/app.js を出力できるようにする
     * いくつかのオプションを渡せるようにしたい
       * とりあえずタイトルタグぐらい？
+    * ~~API と同じリポジトリでいける？ → やってみた~~
+    * ~~gulp carte で public/app.js を出力できるようにする → した~~
 * その他
   * quiz mode みたいのほしい
   * wiki にも git みたいなタグをつけたい
