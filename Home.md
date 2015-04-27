@@ -49,7 +49,6 @@ Welcome to the carte wiki!
     * いくつかのオプションを渡せるようにしたい
       * とりあえずタイトルタグぐらい？
 * その他
-  * word(name, description) を card(title, content) に変更
   * quiz mode みたいのほしい
   * wiki にも git みたいなタグをつけたい
   * カード内スクロール (scropsy?)
@@ -57,9 +56,10 @@ Welcome to the carte wiki!
     * やるならプレビューにもチャレンジ
   * docker 対応
   * 編集履歴表示
-  * リポジトリ名を dictionary から carte に変更
   * フィード
   * 忘れてそうな単語を忘却曲線にあわせて質問してくれる
+  * ~~リポジトリ名を dictionary から carte に変更~~
+  * ~~word(name, description) を card(title, content) に変更~~
   * ~~word と model の変数名の統一~~
   * ~~ネーミング~~
     * ~~dictionary~~
