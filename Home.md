@@ -33,6 +33,7 @@ Welcome to the carte wiki!
   * ~~Enter で検索~~
 * new/edit
   * タグ
+  * モーダルで背景部分をクリックしたときキャンセルの挙動にしたい
 * show
   * show するときに word の add イベントが発火しない
     * 別の collection にすり替わってしまっている？
