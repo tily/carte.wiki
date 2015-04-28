@@ -16,7 +16,7 @@ Welcome to the carte wiki!
 ## TODO
 
 * list
-  * random をリロードできない
+  * random をリロードできない → seed 的なものを渡すようにするとよさそう
   * ページネートをクリックするとページネートが消えてしまうのを直したい
     * あと最初、最後のページのときボタンがでなくなる問題ある
     * << >> リンクもつけたい
@@ -51,6 +51,7 @@ Welcome to the carte wiki!
 * 配布
   * API 部分 (gem)
     * フィードで title とか description も必要だな
+      * browserify-data
     * ~~mongoid.yml の渡し方を検討 → config.ru の中でクラスを上書き~~
     * いくつかの設定をオプションとして切り出したい
     * ~~public フォルダを指定できるように~~
