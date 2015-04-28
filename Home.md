@@ -2,6 +2,8 @@ Welcome to the carte wiki!
 
 ## MEMO
 
+* browserify の require で正しいパスを指定しているのに {} が返ってくる
+  * 循環参照が原因だった ([javascript - Browserify require returns an empty object - Stack Overflow](http://stackoverflow.com/questions/26445828/browserify-require-returns-an-empty-object))
 * [react-bootstrap ModalTrigger doesn't hide when the parent element is unmounted - Stack Overflow](http://stackoverflow.com/questions/28611583/react-bootstrap-modaltrigger-doesnt-hide-when-the-parent-element-is-unmounted)
   * "Turns out it was a misuse of React's "key" property. We gave the mapped objects integer keys, so when the render was called again, the same initial keys were given, which is why React thought it should reuse the same DOM element."
 * carte という辞書のような Wiki のような情報カードのような Web アプリケーションを作っている
