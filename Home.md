@@ -2,6 +2,8 @@ Welcome to the carte wiki!
 
 ## MEMO
 
+* [react-bootstrap ModalTrigger doesn't hide when the parent element is unmounted - Stack Overflow](http://stackoverflow.com/questions/28611583/react-bootstrap-modaltrigger-doesnt-hide-when-the-parent-element-is-unmounted)
+  * "Turns out it was a misuse of React's "key" property. We gave the mapped objects integer keys, so when the render was called again, the same initial keys were given, which is why React thought it should reuse the same DOM element."
 * carte という辞書のような Wiki のような情報カードのような Web アプリケーションを作っている
 * contextualization
 * bootstrap のリンクのスタイルの上書き、!important を指定するといいっぽい
@@ -151,3 +153,6 @@ Welcome to the carte wiki!
 * [Bootstrap CSS Animate Loading Icon Button snippet - IX40JtAdD8](http://www.bootply.com/128062)
 * [Query String Node.js v0.12.2 Manual & Documentation](https://nodejs.org/api/querystring.html)
   * browerify からも使えた
+* [Confusing error message when passing non string, non component class to React.createElement · Issue #3478 · facebook/react](https://github.com/facebook/react/issues/3478)
+  * TypeError: type.toUpperCase is not a function というエラーになったがそれでも分かりづらいと思う
+* 
