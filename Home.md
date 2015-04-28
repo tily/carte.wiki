@@ -10,6 +10,9 @@ Welcome to the carte wiki!
 ## TODO
 
 * list
+  * ページネートをクリックするとページネートが消えてしまうのを直したい
+    * あと最初、最後のページのときボタンがでなくなる問題ある
+    * << >> リンクもつけたい
   * loading アイコン表示、というか 9 つのカードを表示し、すべてに loading と表示
   * ページネート
   * 検索対象の選択 (name or description)
@@ -26,6 +29,8 @@ Welcome to the carte wiki!
   * show するときに word の add イベントが発火しない
     * 別の collection にすり替わってしまっている？
   * 左右の単語は薄く表示、マウスオーバーで色が濃くなる
+  * not found 時の表示
+  * 表示する項目が 8 個以下の場合の表示の仕方
   * ~~パーマリンク~~
 * edit
   * put しているときにこれを使う [Ladda for Bootstrap 3 UI](http://msurguy.github.io/ladda-bootstrap/)
@@ -49,6 +54,7 @@ Welcome to the carte wiki!
     * ~~API と同じリポジトリでいける？ → やってみた~~
     * ~~gulp carte で public/app.js を出力できるようにする → した~~
 * その他
+  * カードゲームモード
   * 速度改善
     * インデクスはる
   * サーバーサイドを hubot + express にしたい
