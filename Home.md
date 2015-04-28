@@ -162,4 +162,4 @@ Welcome to the carte wiki!
   * browerify からも使えた
 * [Confusing error message when passing non string, non component class to React.createElement · Issue #3478 · facebook/react](https://github.com/facebook/react/issues/3478)
   * TypeError: type.toUpperCase is not a function というエラーになったがそれでも分かりづらいと思う
-* 
+* [Backbone.js - model.save() not firing a PUT request - Stack Overflow](http://stackoverflow.com/questions/17223356/backbone-js-model-save-not-firing-a-put-request)
