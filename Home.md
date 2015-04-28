@@ -49,6 +49,8 @@ Welcome to the carte wiki!
     * ~~API と同じリポジトリでいける？ → やってみた~~
     * ~~gulp carte で public/app.js を出力できるようにする → した~~
 * その他
+  * 速度改善
+    * インデクスはる
   * サーバーサイドを hubot + express にしたい
   * quiz mode みたいのほしい
   * wiki にも git みたいなタグをつけたい
