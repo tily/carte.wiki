@@ -10,6 +10,7 @@ Welcome to the carte wiki!
 ## TODO
 
 * list
+  * random をリロードできない
   * ページネートをクリックするとページネートが消えてしまうのを直したい
     * あと最初、最後のページのときボタンがでなくなる問題ある
     * << >> リンクもつけたい
@@ -63,6 +64,9 @@ Welcome to the carte wiki!
   * カード内スクロール (scropsy?)
   * markdown 対応
     * やるならプレビューにもチャレンジ
+    * CodeMirror
+    * https://github.com/joelburget/react-live-editor
+    * https://github.com/ForbesLindesay/react-code-mirror
   * docker 対応
   * 編集履歴表示
   * フィード
