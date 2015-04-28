@@ -67,6 +67,7 @@ Welcome to the carte wiki!
   * カードゲームモード
   * 速度改善
     * インデクスはる
+    * collection add イベントでいちいち描画しなおしてるせいで表示おそい気がする
   * サーバーサイドを hubot + express にしたい
   * quiz mode みたいのほしい
   * wiki にも git みたいなタグをつけたい
