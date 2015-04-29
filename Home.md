@@ -54,8 +54,7 @@ Welcome to the carte wiki!
   * ~~PUT している間は name, description の入力フォームを無効化する~~
 * 配布
   * API 部分 (gem)
-    * フィードで title とか description も必要だな
-      * browserify-data
+    * ~~フィードで title とか description も必要だな~~
     * ~~mongoid.yml の渡し方を検討 → config.ru の中でクラスを上書き~~
     * いくつかの設定をオプションとして切り出したい
     * ~~public フォルダを指定できるように~~
@@ -63,15 +62,18 @@ Welcome to the carte wiki!
   * UI 部分 (npm or bower)
     * いくつかのオプションを渡せるようにしたい
       * とりあえずタイトルタグぐらい？
+      * browserify-data
     * ~~API と同じリポジトリでいける？ → やってみた~~
     * ~~gulp carte で public/app.js を出力できるようにする → した~~
 * その他
-  * カードゲームモード
+  * 応用
+    * カードゲームモード
+    * 忘れてそうな単語を忘却曲線にあわせて質問してくれるモード
+    * quiz mode みたいのほしい
   * 速度改善
     * インデクスはる
     * collection add イベントでいちいち描画しなおしてるせいで表示おそい気がする
   * サーバーサイドを hubot + express にしたい
-  * quiz mode みたいのほしい
   * wiki にも git みたいなタグをつけたい
   * カード内スクロール (scropsy?)
   * markdown 対応
@@ -82,7 +84,6 @@ Welcome to the carte wiki!
   * docker 対応
   * 編集履歴表示
   * フィード
-  * 忘れてそうな単語を忘却曲線にあわせて質問してくれる
   * ~~リポジトリ名を dictionary から carte に変更~~
   * ~~word(name, description) を card(title, content) に変更~~
   * ~~word と model の変数名の統一~~
