@@ -70,8 +70,8 @@ Welcome to the carte wiki!
   * 速度改善
     * インデクスはる
     * collection add イベントでいちいち描画しなおしてるせいで表示おそい気がする
-  * カード内スクロール (scropsy?)
   * docker 対応
+  * ~~カード内スクロール (scropsy?)~~
   * ~~フィード~~
   * ~~リポジトリ名を dictionary から carte に変更~~
   * ~~word(name, description) を card(title, content) に変更~~
