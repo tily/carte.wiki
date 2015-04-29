@@ -1,5 +1,13 @@
 Welcome to the carte wiki!
 
+# CURRENT
+
+* 検索対象の選択 (name or description)
+* シングルページ内での 2 度目の new に失敗する (?)
+* not found 時の表示
+* 表示する項目が 8 個以下の場合の表示の仕方
+* いくつかの設定をオプションとして切り出したい
+
 ## MEMO
 
 * ...@props というのは何の記法？ → https://facebook.github.io/react/docs/reusable-components.html Transferring Props というのに書いてあった
@@ -17,8 +25,8 @@ Welcome to the carte wiki!
 ## TODO
 
 * list
-  * loading アイコン表示、というか 9 つのカードを表示し、すべてに loading と表示
   * 検索対象の選択 (name or description)
+  * ~~loading アイコン表示、というか 9 つのカードを表示し、すべてに loading と表示~~
   * ~~タイトルタグへの反映 → クソコードだがとりあえず実装した~~
   * ~~アドレスバーへの URL 反映~~
   * ~~random の場合はページネートではなく更新ボタンにする~~
