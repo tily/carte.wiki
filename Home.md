@@ -44,7 +44,7 @@ Welcome to the carte wiki!
   * ~~show するときに word の add イベントが発火しない~~
     * ~~別の collection にすり替わってしまっている？~~
 * edit
-  * put しているときにこれを使う [Ladda for Bootstrap 3 UI](http://msurguy.github.io/ladda-bootstrap/)
+  * ~~put しているときにこれを使う [Ladda for Bootstrap 3 UI](http://msurguy.github.io/ladda-bootstrap/) → これではないけどやった~~
   * ~~編集モーダルダイアログにする~~
   * ~~ニョーンと伸びて広々と編集できるみたいにする → モーダルにするのでやらない~~
   * ~~専用 edit ページも用意する？ (new と共通の文字が大きなもの) →最終的にはモーダルにしたいのでとりあえず却下~~
