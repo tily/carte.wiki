@@ -8,3 +8,7 @@
   * CodeMirror
   * https://github.com/joelburget/react-live-editor
   * https://github.com/ForbesLindesay/react-code-mirror
+* 応用
+  * カードゲームモード
+  * 忘れてそうな単語を忘却曲線にあわせて質問してくれるモード
+  * quiz mode みたいのほしい
