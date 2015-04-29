@@ -66,11 +66,9 @@ Welcome to the carte wiki!
     * ~~API と同じリポジトリでいける？ → やってみた~~
     * ~~gulp carte で public/app.js を出力できるようにする → した~~
 * その他
-
   * 速度改善
     * インデクスはる
     * collection add イベントでいちいち描画しなおしてるせいで表示おそい気がする
-  * docker 対応
   * ~~カード内スクロール (scropsy?)~~
   * ~~フィード~~
   * ~~リポジトリ名を dictionary から carte に変更~~
