@@ -37,12 +37,12 @@ Welcome to the carte wiki!
   * バリデーションメッセージを英語に
   * ~~モーダルで背景部分をクリックしたときキャンセルの挙動にしたい → Modal に {...@props} を指定したら自動でそうなった~~
 * show
-  * show するときに word の add イベントが発火しない
-    * 別の collection にすり替わってしまっている？
   * 真ん中のカードを強調、左右の単語は薄く表示、マウスオーバーで色が濃くなる
   * not found 時の表示
   * 表示する項目が 8 個以下の場合の表示の仕方
   * ~~パーマリンク~~
+  * ~~show するときに word の add イベントが発火しない~~
+    * ~~別の collection にすり替わってしまっている？~~
 * edit
   * put しているときにこれを使う [Ladda for Bootstrap 3 UI](http://msurguy.github.io/ladda-bootstrap/)
   * 編集モーダルダイアログにする
