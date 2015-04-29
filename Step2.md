@@ -1,5 +1,6 @@
 ## TODO
 
+* docker 対応
 * カードへのタグ付け
 * 編集履歴表示
 * サーバーサイドを hubot + express にしたい
