@@ -67,24 +67,13 @@ Welcome to the carte wiki!
     * ~~API と同じリポジトリでいける？ → やってみた~~
     * ~~gulp carte で public/app.js を出力できるようにする → した~~
 * その他
-  * 応用
-    * カードゲームモード
-    * 忘れてそうな単語を忘却曲線にあわせて質問してくれるモード
-    * quiz mode みたいのほしい
+
   * 速度改善
     * インデクスはる
     * collection add イベントでいちいち描画しなおしてるせいで表示おそい気がする
-  * サーバーサイドを hubot + express にしたい
-  * wiki にも git みたいなタグをつけたい
   * カード内スクロール (scropsy?)
-  * markdown 対応
-    * やるならプレビューにもチャレンジ
-    * CodeMirror
-    * https://github.com/joelburget/react-live-editor
-    * https://github.com/ForbesLindesay/react-code-mirror
   * docker 対応
-  * 編集履歴表示
-  * フィード
+  * ~~フィード~~
   * ~~リポジトリ名を dictionary から carte に変更~~
   * ~~word(name, description) を card(title, content) に変更~~
   * ~~word と model の変数名の統一~~
