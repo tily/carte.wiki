@@ -2,8 +2,11 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* 編集履歴表示
+* docker 対応
+* 5 個以下のとき show ページがおかしい
+* 404 ハンドリング
 * ページネートを react component として別ファイルに切り出す
-* マルチテナント化
 * markdown 対応を入れたらなんか carte-francais がおかしくなった
 * ページ数が多い場合にページネートリンクが乱れる (cartes-francais)
 * タイトルをもう少しまともに
@@ -19,21 +22,17 @@ Welcome to the carte wiki!
   * s3 つかってオブジェクトのパスをカードのレコードに保存
 * more デザインカスタマイズ
 * iPhone から追加、編集できない
+* カードへのタグ付け
+  * タグによる検索
+  * タグ補完
 * Apple Touch アイコンつけたい
 * ガチな pjax 対応 (twitter card とか対応できる)
   * view を使い回すためにサーバーサイドも node.js にしたほうがよさそう
 * `http://carte-heaven.herokuapp.com/#/<h1>aaa</h1>` パーマリンク見れない
 * サーバーサイド、regexp を /i で並び替えすべき
-* 5 個以下のとき show ページがおかしい
 * カードの数が少ないときに random が表示されない
   * カードの数が少ないときではなく、レコード数からサンプルして id を割り出しているため、一度削除してしまった要素が見つからず返却されないことがある
 * モデルの fetch を react の中ではなく router の中でやったほうがいいかも
-* 404 ハンドリング
-* docker 対応
-* カードへのタグ付け
-  * タグによる検索
-  * タグ補完
-* 編集履歴表示
 * サーバーサイドを hubot + express にしたい
 * wiki にも git みたいなタグをつけたい
 * oembed 対応
@@ -44,6 +43,7 @@ Welcome to the carte wiki!
   * 忘れてそうな単語を忘却曲線にあわせて質問してくれるモード
   * quiz mode みたいのほしい
 * ページネート に << >> リンクもつけたい
+* マルチテナント化
 
 ## DONE
 
