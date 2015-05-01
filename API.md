@@ -1,6 +1,14 @@
-## Search cards (`GET /cards.json`)
+## Common Errors
 
-### Params
+## APIs
+
+### Search cards
+
+```
+GET /cards.json
+```
+
+#### Params
 
 * order
   * desc
@@ -10,13 +18,10 @@
   * created_at
   * updated_at
 * page
-  * 
 
-### JSON
+#### response
 
-GET /cards.json
-
-### RSS
+#### sample 
 
 ## get card
 
@@ -31,3 +36,6 @@ GET /cards/:title/history.json
 POST /cards.json
 
 ## update card
+
+### Feeds
+
