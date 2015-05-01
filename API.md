@@ -1,4 +1,4 @@
-## search cards
+## Search cards (`GET /cards.json`)
 
 ### Params
 
