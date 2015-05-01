@@ -7,6 +7,7 @@ Welcome to the carte wiki!
 * 5 個以下のとき show ページがおかしい
 * 404 ハンドリング
 * ページネートを react component として別ファイルに切り出す
+  * iPhone だったら右下にもページネート表示
 * markdown 対応を入れたらなんか carte-francais がおかしくなった
 * ページ数が多い場合にページネートリンクが乱れる (cartes-francais)
 * タイトルをもう少しまともに
