@@ -1,12 +1,5 @@
 Welcome to the carte wiki!
 
-# CURRENT
-
-* 検索対象の選択 (name or description)
-* not found 時の表示
-* 表示する項目が 8 個以下の場合の表示の仕方
-* いくつかの設定をオプションとして切り出したい
-
 ## MEMO
 
 * ...@props というのは何の記法？ → https://facebook.github.io/react/docs/reusable-components.html Transferring Props というのに書いてあった
