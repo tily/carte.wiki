@@ -1,5 +1,7 @@
 ## TODO
 
+* iPhone から追加、編集できない
+* Apple Touch アイコンできない
 * ガチな pjax 対応 (twitter card とか対応できる)
 * `http://carte-heaven.herokuapp.com/#/<h1>aaa</h1>` パーマリンク見れない
 * js 側の title タグの更新がまだ carte 固定になっている
