@@ -2,6 +2,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* ページ数が多い場合にページネートリンクが乱れる (cartes-francais)
 * タイトルをもう少しまともに
 * リンクのスタイルを考える
 * サーバーサイドの mongoid 関連タスクを gem に切り出す
