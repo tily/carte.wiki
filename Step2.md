@@ -1,7 +1,7 @@
 ## TODO
 
 * ガチな pjax 対応 (twitter card とか対応できる)
-* http://carte-heaven.herokuapp.com/#/<h1>aaa</h1> パーマリンク見れない
+* `http://carte-heaven.herokuapp.com/#/<h1>aaa</h1>` パーマリンク見れない
 * js 側の title タグの更新がまだ carte 固定になっている
 * サーバーサイド、regexp を /i で並び替えすべき
 * 5 個以下のとき show ページがおかしい
