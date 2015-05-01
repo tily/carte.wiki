@@ -49,6 +49,5 @@ Welcome to the carte wiki!
 ## DONE
 
 * サーバー
-  * config.ru から config.json を読み込んでいるのにうまく set できていなかった
+  * サーバーサイドの設定を settings ではなく settings.carte から読み出すように変更
 * クライアント
-  * sinatra で config を直接 set せず set :config にする
