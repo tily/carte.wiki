@@ -2,6 +2,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* マルチテナント化
 * ページ数が多い場合にページネートリンクが乱れる (cartes-francais)
 * タイトルをもう少しまともに
 * リンクのスタイルを考える
