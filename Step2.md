@@ -20,6 +20,7 @@
 * 編集履歴表示
 * サーバーサイドを hubot + express にしたい
 * wiki にも git みたいなタグをつけたい
+* 改行対応
 * markdown 対応
   * やるならプレビューにもチャレンジ
   * CodeMirror
