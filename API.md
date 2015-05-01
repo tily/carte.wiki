@@ -2,7 +2,7 @@
 
 ## APIs
 
-### Search cards
+### Search Cards
 
 ```
 GET /cards.json
@@ -10,6 +10,10 @@ GET /cards.json
 
 #### Params
 
+* title
+  * regexp
+* description
+  * regexp
 * order
   * desc
   * asc
@@ -31,11 +35,18 @@ GET /cards/:title.json
 
 GET /cards/:title/history.json
 
-## create card
+### Create Card
 
+```
 POST /cards.json
+```
 
-## update card
+#### Body
+
+* title
+* name
+
+### Update Cards
 
 ### Feeds
 
