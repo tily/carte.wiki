@@ -4,6 +4,7 @@ Welcome to the carte wiki!
 
 * ページネートを react component として別ファイルに切り出す
 * マルチテナント化
+* markdown 対応を入れたらなんか carte-francais がおかしくなった
 * ページ数が多い場合にページネートリンクが乱れる (cartes-francais)
 * タイトルをもう少しまともに
 * リンクのスタイルを考える
