@@ -35,8 +35,6 @@ Welcome to the carte wiki!
 * 編集履歴表示
 * サーバーサイドを hubot + express にしたい
 * wiki にも git みたいなタグをつけたい
-* 改行対応
-* URL 自動リンク対応
 * oembed 対応
 * markdown プレビュー
 * markdown でリストをもう少し左に寄せたい
