@@ -3,7 +3,6 @@ Welcome to the carte wiki!
 ## TODO
 
 * ページネートを react component として別ファイルに切り出す
-* config.ru から config.json を読み込んでいるのにうまく set できていなかった
 * マルチテナント化
 * ページ数が多い場合にページネートリンクが乱れる (cartes-francais)
 * タイトルをもう少しまともに
@@ -12,7 +11,6 @@ Welcome to the carte wiki!
 * show ページの左上にカードのタイトルを表示
 * A to Z や Latest も押したらリロードしてほしい (他の誰かが更新しているかもしれない)
 * firefox でローディングアイコンがクルクル回らない
-* sinatra で config を直接 set せず set :config にする
 * windows でスクロールが不要なときもスクロールバーが出てしまう
 * モデルのバリデーション設定を config に切り出す
 * JS をクライアントにキャッシュさせる
@@ -49,3 +47,8 @@ Welcome to the carte wiki!
 * ページネート に << >> リンクもつけたい
 
 ## DONE
+
+* サーバー
+  * config.ru から config.json を読み込んでいるのにうまく set できていなかった
+* クライアント
+  * sinatra で config を直接 set せず set :config にする
