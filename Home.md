@@ -7,7 +7,6 @@ Welcome to the carte wiki!
 * iPhone で左右の padding がせまい
 * 編集履歴表示
 * docker 対応
-* 5 個以下のとき show ページがおかしい
 * 404 ハンドリング
 * ページネートを react component として別ファイルに切り出す
   * iPhone だったら右下にもページネート表示
@@ -53,6 +52,8 @@ Welcome to the carte wiki!
   * API の PUT /cards/:title.json で new_title を指定しないとタイトルなしのカードになってしまうバグを修正
 * クライアント
   * 編集するとモーダルが閉じた直後の該当カードに古いカードの内容と新しいカードの内容の両方が表示されてしまうバグを修正
+* その他
+  * 5 個以下のとき show ページがおかしいと思っていたが大丈夫だった
 
 ## LINK
 
