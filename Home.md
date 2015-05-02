@@ -11,7 +11,6 @@ Welcome to the carte wiki!
 * markdown 対応を入れたらなんか carte-francais がおかしくなった
 * ページ数が多い場合にページネートリンクが乱れる (cartes-francais)
 * タイトルをもう少しまともに
-* リンクのスタイルを考える
 * サーバーサイドの mongoid 関連タスクを gem に切り出す
 * show ページの左上にカードのタイトルを表示
 * A to Z や Latest も押したらリロードしてほしい (他の誰かが更新しているかもしれない)
@@ -50,6 +49,7 @@ Welcome to the carte wiki!
 
 * サーバー
   * サーバーサイドの設定を settings ではなく settings.carte から読み出すように変更
+  * リンクの色を link_color として config.json に切り出せるように
 * クライアント
   * カードからはみ出た分はスクロールせず表示しないように
   * iOS の Safari からカード追加・編集ができるように
