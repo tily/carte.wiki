@@ -49,14 +49,6 @@ Welcome to the carte wiki!
 
 ## DONE
 
-* サーバー
-  * API の PUT /cards/:title.json で new_title を指定しないとタイトルなしのカードになってしまうバグを修正
-  * タグ API 追加
-* クライアント
-  * 編集するとモーダルが閉じた直後の該当カードに古いカードの内容と新しいカードの内容の両方が表示されてしまうバグを修正
-* その他
-  * 5 個以下のとき show ページがおかしいと思っていたが大丈夫だった
-
 ## LINK
 
 * [detect ipad/iphone webview via javascript - Stack Overflow](http://stackoverflow.com/questions/4460205/detect-ipad-iphone-webview-via-javascript)
