@@ -2,6 +2,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* BASIC 認証対応
 * フィードアイコンつける
 * iPhone で左右の padding がせまい
 * 編集履歴表示
