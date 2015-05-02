@@ -6,7 +6,6 @@ Welcome to the carte wiki!
 * フォームからのタグによる検索
 * 作成・編集画面でのタグ補完
 * add tag validation (tag length and tag list size)
-* BASIC 認証対応
 * フィードアイコンつける
 * 編集履歴表示
 * docker 対応
@@ -19,11 +18,11 @@ Welcome to the carte wiki!
 * タイトルをもう少しまともに
 * サーバーサイドの mongoid 関連タスクを gem に切り出す
 * A to Z や Latest も押したらリロードしてほしい (他の誰かが更新しているかもしれない)
-* firefox でローディングアイコンがクルクル回らない
 * スタイル
   * iPhone のカード追加ボタンが変な位置にある
   * iPhone で左右の padding がせまい
   * markdown でリストをもう少し左に寄せたい
+  * firefox でローディングアイコンがクルクル回らない
 * JS をクライアントにキャッシュさせる
 * 画像をアップロードできるようにする
   * s3 つかってオブジェクトのパスをカードのレコードに保存
@@ -31,6 +30,7 @@ Welcome to the carte wiki!
   * more デザインカスタマイズ
   * Apple Touch アイコンつけたい
   * モデルのバリデーション設定を config に切り出す
+  * BASIC 認証対応
 * ガチな pjax 対応 (twitter card とか対応できる)
   * view を使い回すためにサーバーサイドも node.js にしたほうがよさそう
 * `http://carte-heaven.herokuapp.com/#/<h1>aaa</h1>` パーマリンク見れない
@@ -46,7 +46,6 @@ Welcome to the carte wiki!
   * カードゲームモード
   * 忘れてそうな単語を忘却曲線にあわせて質問してくれるモード
   * quiz mode みたいのほしい
-* ページネート に << >> リンクもつけたい
 * マルチテナント化
 
 ## DONE
