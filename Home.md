@@ -31,15 +31,14 @@ Welcome to the carte wiki!
   * Apple Touch アイコンつけたい
   * モデルのバリデーション設定を config に切り出す
   * BASIC 認証対応
-* ガチな pjax 対応 (twitter card とか対応できる)
-  * view を使い回すためにサーバーサイドも node.js にしたほうがよさそう
 * `http://carte-heaven.herokuapp.com/#/<h1>aaa</h1>` パーマリンク見れない
 * サーバーサイド、regexp を /i で並び替えすべき
 * カードの数が少ないときに random が表示されない
   * カードの数が少ないときではなく、レコード数からサンプルして id を割り出しているため、一度削除してしまった要素が見つからず返却されないことがある
 * モデルの fetch を react の中ではなく router の中でやったほうがいいかも
 * サーバーサイドを hubot + express にしたい
-* wiki にも git みたいなタグをつけたい
+* 意味不明
+  * wiki にも git みたいなタグをつけたい
 * oembed 対応
 * markdown プレビュー
 * 応用
@@ -47,6 +46,8 @@ Welcome to the carte wiki!
   * 忘れてそうな単語を忘却曲線にあわせて質問してくれるモード
   * quiz mode みたいのほしい
 * マルチテナント化
+* ガチな pjax 対応 (twitter card とか対応できる)
+  * view を使い回すためにサーバーサイドも node.js にしたほうがよさそう
 
 ## DONE
 
