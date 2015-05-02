@@ -2,6 +2,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* iPhone で左右の padding がせまい
 * 編集履歴表示
 * docker 対応
 * 5 個以下のとき show ページがおかしい
