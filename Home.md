@@ -68,3 +68,4 @@ Welcome to the carte wiki!
 * [Two-Way Binding Helpers | React](https://facebook.github.io/react/docs/two-way-binding-helpers.html)
 * [Random record from MongoDB - Stack Overflow](http://stackoverflow.com/questions/2824157/random-record-from-mongodb)
 * [olahol/react-tagsinput](https://github.com/olahol/react-tagsinput)
+* [react-font-awesome](https://www.npmjs.com/package/react-font-awesome)
