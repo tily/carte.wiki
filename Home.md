@@ -2,6 +2,8 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* フォームからのタグによる検索
+* 作成・編集画面でのタグ補完
 * add tag validation (tag length and tag list size)
 * BASIC 認証対応
 * フィードアイコンつける
@@ -24,9 +26,6 @@ Welcome to the carte wiki!
   * s3 つかってオブジェクトのパスをカードのレコードに保存
 * more デザインカスタマイズ
 * iPhone のカード追加ボタンが変な位置にある
-* カードへのタグ付け
-  * タグによる検索
-  * タグ補完
 * Apple Touch アイコンつけたい
 * ガチな pjax 対応 (twitter card とか対応できる)
   * view を使い回すためにサーバーサイドも node.js にしたほうがよさそう
