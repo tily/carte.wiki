@@ -2,7 +2,6 @@ Welcome to the carte wiki!
 
 ## TODO
 
-* 編集するとビューに二重に追記されてしまうバグ
 * フィードアイコンつける
 * iPhone で左右の padding がせまい
 * 編集履歴表示
