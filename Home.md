@@ -54,3 +54,7 @@ Welcome to the carte wiki!
 * クライアント
   * カードからはみ出た分はスクロールせず表示しないように
   * iOS の Safari からカード追加できるように
+
+## LINK
+
+* [detect ipad/iphone webview via javascript - Stack Overflow](http://stackoverflow.com/questions/4460205/detect-ipad-iphone-webview-via-javascript)
