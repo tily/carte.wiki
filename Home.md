@@ -33,6 +33,10 @@ Welcome to the carte wiki!
   * Apple Touch アイコンつけたい
   * モデルのバリデーション設定を config に切り出す
   * BASIC 認証対応
+* 応用
+  * カードゲームモード
+  * 忘れてそうな単語を忘却曲線にあわせて質問してくれるモード
+  * quiz mode みたいのほしい
 * リファクタリング
   * ページネートを react component として別ファイルに切り出す
   * モデルの fetch を react の中ではなく router の中でやったほうがいいかも
@@ -40,10 +44,6 @@ Welcome to the carte wiki!
   * docker 対応
   * oembed 対応
   * markdown プレビュー
-* 応用
-  * カードゲームモード
-  * 忘れてそうな単語を忘却曲線にあわせて質問してくれるモード
-  * quiz mode みたいのほしい
 * たいへんそう
   * サーバーサイドを hubot + express にしたい
   * マルチテナント化
