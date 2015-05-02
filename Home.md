@@ -2,6 +2,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* add tag validation (tag length and tag list size)
 * BASIC 認証対応
 * フィードアイコンつける
 * iPhone で左右の padding がせまい
