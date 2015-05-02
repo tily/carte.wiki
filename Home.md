@@ -22,7 +22,6 @@ Welcome to the carte wiki!
 * 画像をアップロードできるようにする
   * s3 つかってオブジェクトのパスをカードのレコードに保存
 * more デザインカスタマイズ
-* iPhone からカード編集できない
 * iPhone のカード追加ボタンが変な位置にある
 * カードへのタグ付け
   * タグによる検索
@@ -53,7 +52,7 @@ Welcome to the carte wiki!
   * サーバーサイドの設定を settings ではなく settings.carte から読み出すように変更
 * クライアント
   * カードからはみ出た分はスクロールせず表示しないように
-  * iOS の Safari からカード追加できるように
+  * iOS の Safari からカード追加・編集ができるように
 
 ## LINK
 
