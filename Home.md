@@ -57,3 +57,4 @@ Welcome to the carte wiki!
 * [hashdog/mongoid-simple-tags](https://github.com/hashdog/mongoid-simple-tags)
 * [Add-ons | React](https://facebook.github.io/react/docs/addons.html)
 * [Two-Way Binding Helpers | React](https://facebook.github.io/react/docs/two-way-binding-helpers.html)
+* [Random record from MongoDB - Stack Overflow](http://stackoverflow.com/questions/2824157/random-record-from-mongodb)
