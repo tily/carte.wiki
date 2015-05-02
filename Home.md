@@ -2,31 +2,35 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* carte-francais で初級っぽい単語にタグをつけたい
 * フォームからのタグによる検索
 * 作成・編集画面でのタグ補完
 * add tag validation (tag length and tag list size)
 * BASIC 認証対応
 * フィードアイコンつける
-* iPhone で左右の padding がせまい
 * 編集履歴表示
 * docker 対応
 * 404 ハンドリング
 * ページネートを react component として別ファイルに切り出す
   * iPhone だったら右下にもページネート表示
-* markdown 対応を入れたらなんか carte-francais がおかしくなった
+* バグ
+  * markdown 対応を入れたらなんか carte-francais がおかしくなった
 * ページ数が多い場合にページネートリンクが乱れる (cartes-francais)
 * タイトルをもう少しまともに
 * サーバーサイドの mongoid 関連タスクを gem に切り出す
 * A to Z や Latest も押したらリロードしてほしい (他の誰かが更新しているかもしれない)
 * firefox でローディングアイコンがクルクル回らない
-* windows でスクロールが不要なときもスクロールバーが出てしまう
-* モデルのバリデーション設定を config に切り出す
+* スタイル
+  * iPhone のカード追加ボタンが変な位置にある
+  * iPhone で左右の padding がせまい
+  * markdown でリストをもう少し左に寄せたい
 * JS をクライアントにキャッシュさせる
 * 画像をアップロードできるようにする
   * s3 つかってオブジェクトのパスをカードのレコードに保存
-* more デザインカスタマイズ
-* iPhone のカード追加ボタンが変な位置にある
-* Apple Touch アイコンつけたい
+* カスタマイズ
+  * more デザインカスタマイズ
+  * Apple Touch アイコンつけたい
+  * モデルのバリデーション設定を config に切り出す
 * ガチな pjax 対応 (twitter card とか対応できる)
   * view を使い回すためにサーバーサイドも node.js にしたほうがよさそう
 * `http://carte-heaven.herokuapp.com/#/<h1>aaa</h1>` パーマリンク見れない
@@ -38,7 +42,6 @@ Welcome to the carte wiki!
 * wiki にも git みたいなタグをつけたい
 * oembed 対応
 * markdown プレビュー
-* markdown でリストをもう少し左に寄せたい
 * 応用
   * カードゲームモード
   * 忘れてそうな単語を忘却曲線にあわせて質問してくれるモード
