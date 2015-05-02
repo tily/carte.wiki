@@ -3,6 +3,7 @@ Welcome to the carte wiki!
 ## TODO
 
 * バグ
+  * タグの表示が下に寄ってしまうことあり
   * `http://carte-heaven.herokuapp.com/#/<h1>aaa</h1>` パーマリンク見れない
     * / で別のところにルーティングされているっぽい
   * ページ数が多い場合にページネートリンクが乱れる (cartes-francais)
