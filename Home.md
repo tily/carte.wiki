@@ -5,7 +5,7 @@ Welcome to the carte wiki!
 * バグ
   * `http://carte-heaven.herokuapp.com/#/<h1>aaa</h1>` パーマリンク見れない
   * ページ数が多い場合にページネートリンクが乱れる (cartes-francais)
-  * markdown 対応を入れたらなんか carte-francais がおかしくなった
+    * markdown 対応を入れたらなんか carte-francais がおかしくなった
   * カードの数が少ないときに random が表示されない
     * カードの数が少ないときではなく、レコード数からサンプルして id を割り出しているため、一度削除してしまった要素が見つからず返却されないことがある
 * サーバー
