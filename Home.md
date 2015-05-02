@@ -2,45 +2,44 @@ Welcome to the carte wiki!
 
 ## TODO
 
-* carte-francais で初級っぽい単語にタグをつけたい
-* フォームからのタグによる検索
-* 作成・編集画面でのタグ補完
-* add tag validation (tag length and tag list size)
-* フィードアイコンつける
-* 編集履歴表示
-* docker 対応
-* 404 ハンドリング
-* iPhone だったら右下にもページネート表示
 * バグ
+  * `http://carte-heaven.herokuapp.com/#/<h1>aaa</h1>` パーマリンク見れない
+  * ページ数が多い場合にページネートリンクが乱れる (cartes-francais)
   * markdown 対応を入れたらなんか carte-francais がおかしくなった
   * カードの数が少ないときに random が表示されない
     * カードの数が少ないときではなく、レコード数からサンプルして id を割り出しているため、一度削除してしまった要素が見つからず返却されないことがある
-* ページ数が多い場合にページネートリンクが乱れる (cartes-francais)
-* タイトルをもう少しまともに
-* サーバーサイドの mongoid 関連タスクを gem に切り出す
-* A to Z や Latest も押したらリロードしてほしい (他の誰かが更新しているかもしれない)
+* サーバー
+  * サーバーサイド、regexp を /i で並び替えすべき
+  * add tag validation (tag length and tag list size)
+  * carte-francais で初級っぽい単語にタグをつけたい
+  * JS をクライアントにキャッシュさせる
+  * mongoid 関連タスクを gem に切り出す
+* クライアント
+  * タイトルをもう少しまともに
+  * フォームからのタグによる検索
+  * 作成・編集画面でのタグ補完
+  * フィードアイコンつける
+  * 404 ハンドリング
+  * 編集履歴表示
+  * iPhone だったら右下にもページネート表示
+  * A to Z や Latest も押したらリロードしてほしい (他の誰かが更新しているかもしれない)
 * スタイル
   * iPhone のカード追加ボタンが変な位置にある
   * iPhone で左右の padding がせまい
   * markdown でリストをもう少し左に寄せたい
   * firefox でローディングアイコンがクルクル回らない
-* JS をクライアントにキャッシュさせる
-* 画像をアップロードできるようにする
-  * s3 つかってオブジェクトのパスをカードのレコードに保存
 * カスタマイズ
   * more デザインカスタマイズ
   * Apple Touch アイコンつけたい
   * モデルのバリデーション設定を config に切り出す
   * BASIC 認証対応
-* `http://carte-heaven.herokuapp.com/#/<h1>aaa</h1>` パーマリンク見れない
-* サーバーサイド、regexp を /i で並び替えすべき
 * リファクタリング
   * ページネートを react component として別ファイルに切り出す
   * モデルの fetch を react の中ではなく router の中でやったほうがいいかも
-* 意味不明
-  * wiki にも git みたいなタグをつけたい
-* oembed 対応
-* markdown プレビュー
+* ややたいへん
+  * docker 対応
+  * oembed 対応
+  * markdown プレビュー
 * 応用
   * カードゲームモード
   * 忘れてそうな単語を忘却曲線にあわせて質問してくれるモード
@@ -50,6 +49,10 @@ Welcome to the carte wiki!
   * マルチテナント化
   * ガチな pjax 対応 (twitter card とか対応できる)
   * view を使い回すためにサーバーサイドも node.js にしたほうがよさそう
+  * 画像をアップロードできるようにする
+    * s3 つかってオブジェクトのパスをカードのレコードに保存
+* 意味不明
+  * wiki にも git みたいなタグをつけたい
 
 ## DONE
 
