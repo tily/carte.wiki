@@ -62,3 +62,4 @@ Welcome to the carte wiki!
 * [Color / 2C21A6 / Visa logo blue :: COLOURlovers](http://www.colourlovers.com/color/2C21A6/Visa_logo_blue)
 * [rackt/react-autocomplete](https://github.com/rackt/react-autocomplete)
 * [hashdog/mongoid-simple-tags](https://github.com/hashdog/mongoid-simple-tags)
+* [Add-ons | React](https://facebook.github.io/react/docs/addons.html)
