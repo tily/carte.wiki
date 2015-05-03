@@ -60,6 +60,8 @@ Welcome to the carte wiki!
 
 ## DONE
 
+* サーバー
+  * rake から利用できるタスク (analyze, export, import, reset) を追加
 * クライアント
   * title タグに設定されるパラメーター名の先頭を大文字に
 
