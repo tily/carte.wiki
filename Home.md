@@ -15,8 +15,6 @@ Welcome to the carte wiki!
 * クライアント
   * component に必要な props を定義する
   * 検索テキストをフォームに反映するように
-  * A to Z や Latest も押したらリロードしてほしい (他の誰かが更新しているかもしれない)
-    * 合わせて sort=random 時の seed パラメーターを失くす
   * #tag1 でタグから検索できるように
   * タグのスタイルもう少し分かりやすく
   * iPad から利用している場合は右下にページネートを表示しないほうがいい
@@ -67,6 +65,7 @@ Welcome to the carte wiki!
   * order=random 時も name, description を指定できるように
 * クライアント
   * タイトル、A to Z、Latest、Random、ページリンクを押したときにカードがリロードされるように
+    * Random 時の seed 廃止
 
 ## CHOSE NOT TO DO
 
