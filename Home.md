@@ -1,6 +1,7 @@
 Welcome to the carte wiki!
 
-モダンな Wiki は JSON API で実装されていて、当分スパムの心配がない。
+* モダンな Wiki は JSON API で実装されていて、当分スパムの心配がない
+  * JSON API を叩こうとするスパムあるのかな
 
 ## TODO
 
