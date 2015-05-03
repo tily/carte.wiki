@@ -1,5 +1,7 @@
 Welcome to the carte wiki!
 
+モダンな Wiki は JSON API で実装されていて、当分スパムの心配がない。
+
 ## TODO
 
 * バグ
