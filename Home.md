@@ -54,6 +54,8 @@ Welcome to the carte wiki!
       * まずは content を隠して title をあてさせる、かな
   * カードゲームモード
   * 忘れてそうな単語を忘却曲線にあわせて質問してくれるモード
+  * おやつ情報 掲示板
+  * carte-server で全く別の UI を作る
 * 意味不明
   * wiki にも git みたいなタグをつけたい
 
