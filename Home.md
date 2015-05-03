@@ -36,7 +36,6 @@ Welcome to the carte wiki!
   * モデルのバリデーション設定を config に切り出す
   * BASIC 認証対応
 * リファクタリング
-  * モデルの fetch を react の中ではなく router の中でやったほうがいいかも
 * ややたいへん
   * docker 対応
   * oembed 対応
@@ -59,6 +58,10 @@ Welcome to the carte wiki!
   * wiki にも git みたいなタグをつけたい
 
 ## DONE
+
+## CHOSE NOT TO DO
+
+* モデルの fetch を react の中ではなく router の中でやる
 
 ## LINK
 
