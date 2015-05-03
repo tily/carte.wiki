@@ -15,7 +15,6 @@ Welcome to the carte wiki!
   * add tag validation (tag length and tag list size)
   * carte-francais で初級っぽい単語にタグをつけたい
   * JS をクライアントにキャッシュさせる
-  * mongoid 関連タスクを gem に切り出す
 * クライアント
   * ログ出力まともに
   * フォームからのタグによる検索
