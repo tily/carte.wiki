@@ -13,7 +13,7 @@ Welcome to the carte wiki!
 * サーバー
   * random のときも name, description を指定できるように
   * サーバーサイド、regexp を /i で並び替えすべき
-  * add tag validation (tag length and tag list size)
+  * タグの文字数のバリデーション
   * carte-francais で初級っぽい単語にタグをつけたい
   * JS をクライアントにキャッシュさせる
 * クライアント
@@ -62,6 +62,7 @@ Welcome to the carte wiki!
 
 * サーバー
   * rake から利用できるタスク (analyze, export, import, reset) を追加
+  * タグを 3 つ以上追加できないようにバリデーションを追加
 * クライアント
   * title タグに設定されるパラメーター名の先頭を大文字に
 
