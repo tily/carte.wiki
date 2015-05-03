@@ -25,6 +25,7 @@ Welcome to the carte wiki!
   * 404 ハンドリング
   * 編集履歴表示
   * A to Z や Latest も押したらリロードしてほしい (他の誰かが更新しているかもしれない)
+  * タイトルの Page: 1 を Page: 1/200 のようにしたい
 * スタイル
   * iPhone のカード追加ボタンが変な位置にある
   * iPhone で左右の padding がせまい
