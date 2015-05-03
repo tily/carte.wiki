@@ -36,6 +36,7 @@ Welcome to the carte wiki!
   * モデルのバリデーション設定を config に切り出す
   * BASIC 認証対応
 * リファクタリング
+  * pageParam のとかの関数、似たような処理が多い
 * ややたいへん
   * docker 対応
   * oembed 対応
