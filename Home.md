@@ -7,6 +7,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* config.json のデフォルト値を定義できるようにしたい
 * バグ
   * + ボタンがまだおかしいときある
   * タグが多すぎ、長すぎだと表示が乱れる
