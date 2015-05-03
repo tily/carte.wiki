@@ -3,6 +3,7 @@ Welcome to the carte wiki!
 ## TODO
 
 * バグ
+  * タグが多すぎ、長すぎだと表示が乱れる
   * タグの表示が下に寄ってしまうことあり
   * `http://carte-heaven.herokuapp.com/#/<h1>aaa</h1>` パーマリンク見れない
     * / で別のところにルーティングされているっぽい
@@ -13,7 +14,6 @@ Welcome to the carte wiki!
 * サーバー
   * random のときも name, description を指定できるように
   * サーバーサイド、regexp を /i で並び替えすべき
-  * タグの文字数のバリデーション
   * carte-francais で初級っぽい単語にタグをつけたい
   * JS をクライアントにキャッシュさせる
 * クライアント
@@ -63,7 +63,8 @@ Welcome to the carte wiki!
 
 * サーバー
   * rake から利用できるタスク (analyze, export, import, reset) を追加
-  * タグを 3 つ以上追加できないようにバリデーションを追加
+  * タグを 4 つ以上追加できないようにバリデーションを追加
+  * 11 文字以上のタグを追加できないようにバリデーションを追加
 * クライアント
   * title タグに設定されるパラメーター名の先頭を大文字に
 * その他
