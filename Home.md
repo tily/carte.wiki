@@ -65,7 +65,7 @@ Welcome to the carte wiki!
 * クライアント
   * title タグに設定されるパラメーター名の先頭を大文字に
 * その他
-  * ページネートを react component として別ファイルに切り出す
+  * ページネートを react component として別ファイルに切り出し
 
 ## LINK
 
