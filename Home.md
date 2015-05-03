@@ -72,3 +72,4 @@ Welcome to the carte wiki!
 * [Random record from MongoDB - Stack Overflow](http://stackoverflow.com/questions/2824157/random-record-from-mongodb)
 * [olahol/react-tagsinput](https://github.com/olahol/react-tagsinput)
 * [react-font-awesome](https://www.npmjs.com/package/react-font-awesome)
+* [How to validate Array fields in Mongoid - Milovan Zogovic](http://zogovic.com/post/32932492190/how-to-validate-array-fields-in-mongoid)
