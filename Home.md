@@ -18,7 +18,6 @@ Welcome to the carte wiki!
   * mongoid 関連タスクを gem に切り出す
 * クライアント
   * ログ出力まともに
-  * タイトルをもう少しまともに
   * フォームからのタグによる検索
   * 作成・編集画面でのタグ補完
   * フィードアイコンつける
@@ -60,6 +59,9 @@ Welcome to the carte wiki!
   * wiki にも git みたいなタグをつけたい
 
 ## DONE
+
+* クライアント
+  * title タグに設定されるパラメーター名の先頭を大文字に
 
 ## LINK
 
