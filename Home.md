@@ -42,7 +42,6 @@ Welcome to the carte wiki!
   * カードゲームモード
   * 忘れてそうな単語を忘却曲線にあわせて質問してくれるモード
 * リファクタリング
-  * ページネートを react component として別ファイルに切り出す
   * モデルの fetch を react の中ではなく router の中でやったほうがいいかも
 * ややたいへん
   * docker 対応
@@ -65,6 +64,8 @@ Welcome to the carte wiki!
   * タグを 3 つ以上追加できないようにバリデーションを追加
 * クライアント
   * title タグに設定されるパラメーター名の先頭を大文字に
+* その他
+  * ページネートを react component として別ファイルに切り出す
 
 ## LINK
 
