@@ -14,7 +14,6 @@ Welcome to the carte wiki!
 * サーバー
   * random のときも name, description を指定できるように
   * サーバーサイド、regexp を /i で並び替えすべき
-  * carte-francais で初級っぽい単語にタグをつけたい
   * JS をクライアントにキャッシュさせる
 * クライアント
   * iPad から利用している場合は右下にページネートを表示しないほうがいい
