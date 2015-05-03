@@ -65,6 +65,8 @@ Welcome to the carte wiki!
 * サーバー
   * order=random 時のランダムにカードを選ぶ処理を改善 (mongo の geospatial を使うように)
   * order=random 時も name, description を指定できるように
+* クライアント
+  * タイトル、A to Z、Latest、Random、ページリンクを押したときにカードがリロードされるように
 
 ## CHOSE NOT TO DO
 
