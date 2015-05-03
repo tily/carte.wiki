@@ -59,6 +59,9 @@ Welcome to the carte wiki!
 
 ## DONE
 
+* サーバー
+  * order=random 時のランダムにカードを選ぶ処理を改善 (mongo の geospatial を使うように)
+
 ## CHOSE NOT TO DO
 
 * モデルの fetch を react の中ではなく router の中でやる
