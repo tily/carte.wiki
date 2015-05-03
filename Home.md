@@ -11,6 +11,7 @@ Welcome to the carte wiki!
   * カードの数が少ないときに random が表示されない
     * カードの数が少ないときではなく、レコード数からサンプルして id を割り出しているため、一度削除してしまった要素が見つからず返却されないことがある
 * サーバー
+  * random のときも name, description を指定できるように
   * サーバーサイド、regexp を /i で並び替えすべき
   * add tag validation (tag length and tag list size)
   * carte-francais で初級っぽい単語にタグをつけたい
