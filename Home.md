@@ -10,7 +10,6 @@ Welcome to the carte wiki!
   * ページ数が多い場合にページネートリンクが乱れる (cartes-francais)
     * markdown 対応を入れたらなんか carte-francais がおかしくなった
 * サーバー
-  * random のときも name, description を指定できるように
   * サーバーサイド、regexp を /i で並び替えすべき
   * JS をクライアントにキャッシュさせる
 * クライアント
@@ -63,6 +62,7 @@ Welcome to the carte wiki!
 
 * サーバー
   * order=random 時のランダムにカードを選ぶ処理を改善 (mongo の geospatial を使うように)
+  * order=random 時も name, description を指定できるように
 
 ## CHOSE NOT TO DO
 
