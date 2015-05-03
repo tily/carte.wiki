@@ -59,14 +59,7 @@ Welcome to the carte wiki!
 
 ## DONE
 
-* サーバー
-  * order=random 時のランダムにカードを選ぶ処理を改善 (mongo の geospatial を使うように)
-  * order=random 時も name, description を指定できるように
-* クライアント
-  * タイトル、A to Z、Latest、Random、ページリンクを押したときにカードがリロードされるように
-    * Random 時の seed 廃止
-* 両方
-  * カードのタイトルに / が含まれた場合に表示できないバグを修正
+
 
 ## CHOSE NOT TO DO
 
