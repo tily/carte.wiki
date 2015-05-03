@@ -90,3 +90,4 @@ Welcome to the carte wiki!
 * [javascript - How to refresh a page in a backbone application - Stack Overflow](http://stackoverflow.com/questions/8901574/how-to-refresh-a-page-in-a-backbone-application)
 * [ruby - An Encoded forward slash is being handled as if it was un-encoded - Sinatra - Stack Overflow](http://stackoverflow.com/questions/24335687/an-encoded-forward-slash-is-being-handled-as-if-it-was-un-encoded-sinatra)
 * [ruby on rails - Case-insensitive query criteria with MongoID - Stack Overflow](http://stackoverflow.com/questions/10523575/case-insensitive-query-criteria-with-mongoid)
+* [HerokuのSinatraでBasic認証を使ってアクセス制限をかける - アインシュタインの電話番号](http://blog.ruedap.com/)
