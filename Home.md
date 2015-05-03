@@ -57,6 +57,7 @@ Welcome to the carte wiki!
   * 忘れてそうな単語を忘却曲線にあわせて質問してくれるモード
   * おやつ情報 掲示板
   * carte-server で全く別の UI を作る
+  * carte-heaven のリンクの色を岩波文庫のピンク色にする
 * 意味不明
   * wiki にも git みたいなタグをつけたい
 
