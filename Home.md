@@ -7,9 +7,6 @@ Welcome to the carte wiki!
 
 * タグ一覧、タグのリネーム
 * config 切りだし
-  * デフォルト値
-    * carte/shared/default.json
-      * ユーザーの config.json とのマージが必要
   * 項目
     * デザイン
     * モデルのバリデーション
