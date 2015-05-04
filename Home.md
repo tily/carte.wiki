@@ -42,7 +42,6 @@ Welcome to the carte wiki!
   * more デザインカスタマイズ
   * Apple Touch アイコンつけたい
   * モデルのバリデーション設定を config に切り出す
-  * BASIC 認証対応
 * リファクタリング
   * pageParam のとかの関数、似たような処理が多い
 * ややたいへん
@@ -74,6 +73,7 @@ Welcome to the carte wiki!
 ## CHOSE NOT TO DO
 
 * モデルの fetch を react の中ではなく router の中でやる
+* BASIC 認証対応 -> 利用者側で対応すればよい
 
 ## LINK
 
