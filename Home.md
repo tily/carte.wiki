@@ -15,10 +15,10 @@ Welcome to the carte wiki!
     * メニュー表示を config.json で行えるように
       * #/ でアクセスしたときのデフォルトのパラメーターをつけるのもやりたい
     * モデルのバリデーション
-    * apple touch icon?
     * アイコンが public/images/icon.png 固定なのを直したい
 * index.html とか css もクライアント側で出すようにしたい
   * css、cdn を使わないようにしたい
+  * apple touch icon?
 * 全カードの数をどこかに表示したい
 * バグ
   * タグが多すぎ、長すぎだと表示が乱れる
