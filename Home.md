@@ -18,7 +18,6 @@ Welcome to the carte wiki!
     * markdown 対応を入れたらなんか carte-francais がおかしくなった
 * サーバー
   * サーバーサイド、regexp を /i で並び替えすべき
-  * JS をクライアントにキャッシュさせる
 * クライアント
   * css、cdn を使わないようにしたい
   * メニュー表示を config.json で行えるように
@@ -69,6 +68,8 @@ Welcome to the carte wiki!
 
 ## DONE
 
+* サーバー
+  * JS をクライアントにキャッシュさせる
 * クライアント
   * フィードアイコンつける
 
