@@ -93,3 +93,5 @@ Welcome to the carte wiki!
 * [ruby - An Encoded forward slash is being handled as if it was un-encoded - Sinatra - Stack Overflow](http://stackoverflow.com/questions/24335687/an-encoded-forward-slash-is-being-handled-as-if-it-was-un-encoded-sinatra)
 * [ruby on rails - Case-insensitive query criteria with MongoID - Stack Overflow](http://stackoverflow.com/questions/10523575/case-insensitive-query-criteria-with-mongoid)
 * [HerokuのSinatraでBasic認証を使ってアクセス制限をかける - アインシュタインの電話番号](http://blog.ruedap.com/)
+* [list of transforms · substack/node-browserify Wiki](https://github.com/substack/node-browserify/wiki/list-of-transforms)
+* [browserify-css](https://www.npmjs.com/package/browserify-css)
