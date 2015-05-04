@@ -7,6 +7,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* アイコンが public/images/icon.png 固定なのを直したい
 * config.json のデフォルト値を定義できるようにしたい
 * バグ
   * + ボタンがまだおかしいときある
@@ -69,8 +70,6 @@ Welcome to the carte wiki!
   * wiki にも git みたいなタグをつけたい
 
 ## DONE
-
-
 
 ## CHOSE NOT TO DO
 
