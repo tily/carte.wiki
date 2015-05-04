@@ -16,6 +16,7 @@ Welcome to the carte wiki!
     * apple touch icon?
 * build, watch タスクを npm パッケージ側に埋め込む
 * アイコンが public/images/icon.png 固定なのを直したい
+* 全カードの数をどこかに表示したい
 * バグ
   * + ボタンがまだおかしいときある
   * タグが多すぎ、長すぎだと表示が乱れる
