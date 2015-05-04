@@ -7,6 +7,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* build, watch タスクを npm パッケージ側に埋め込む
 * アイコンが public/images/icon.png 固定なのを直したい
 * config.json のデフォルト値を定義できるようにしたい
 * バグ
