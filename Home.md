@@ -16,6 +16,7 @@ Welcome to the carte wiki!
     * モデルのバリデーション
     * apple touch icon?
     * アイコンが public/images/icon.png 固定なのを直したい
+* index.html とか css もクライアント側で出すようにしたい
 * 全カードの数をどこかに表示したい
 * バグ
   * + ボタンがまだおかしいときある
