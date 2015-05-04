@@ -29,7 +29,6 @@ Welcome to the carte wiki!
   * css、cdn を使わないようにしたい
   * バリデーションエラー時にブルブル震えるエフェクト
   * component に必要な props を定義する
-  * 検索テキストをフォームに反映するように
   * #tag1 でタグから検索できるように
   * タグのスタイルもう少し分かりやすく
   * iPad から利用している場合は右下にページネートを表示しないほうがいい
@@ -69,7 +68,10 @@ Welcome to the carte wiki!
 
 ## DONE
 
-* build, watch タスクを npm パッケージ側に埋め込むように
+* クライアント
+  * build, watch タスクを npm パッケージ側に埋め込むように
+  * 現在の検索テキストがフォームに反映されるように
+
 
 ## CHOSE NOT TO DO
 
