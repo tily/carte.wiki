@@ -12,8 +12,6 @@ Welcome to the carte wiki!
       * ユーザーの config.json とのマージが必要
   * 項目
     * デザイン
-    * メニュー表示を config.json で行えるように
-      * #/ でアクセスしたときのデフォルトのパラメーターをつけるのもやりたい
     * モデルのバリデーション
     * アイコンが public/images/icon.png 固定なのを直したい
 * index.html とか css もクライアント側で出すようにしたい
