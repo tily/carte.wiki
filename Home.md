@@ -96,3 +96,5 @@ Welcome to the carte wiki!
 * [HerokuのSinatraでBasic認証を使ってアクセス制限をかける - アインシュタインの電話番号](http://blog.ruedap.com/)
 * [list of transforms · substack/node-browserify Wiki](https://github.com/substack/node-browserify/wiki/list-of-transforms)
 * [browserify-css](https://www.npmjs.com/package/browserify-css)
+* [caching - Disabling Chrome cache for website development - Stack Overflow](http://stackoverflow.com/questions/5690269/disabling-chrome-cache-for-website-development)
+  * devtools でのキャッシュ有効/無効きりかえ
