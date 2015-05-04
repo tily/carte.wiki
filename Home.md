@@ -5,6 +5,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* タグ一覧、タグのリネーム
 * config 切りだし
   * デフォルト値
     * carte/shared/default.json
