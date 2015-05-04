@@ -20,6 +20,7 @@ Welcome to the carte wiki!
   * サーバーサイド、regexp を /i で並び替えすべき
   * JS をクライアントにキャッシュさせる
 * クライアント
+  * css、cdn を使わないようにしたい
   * メニュー表示を config.json で行えるように
   * バリデーションエラー時にブルブル震えるエフェクト
   * component に必要な props を定義する
@@ -30,7 +31,6 @@ Welcome to the carte wiki!
   * ログ出力まともに
   * フォームからのタグによる検索
   * 作成・編集画面でのタグ補完
-  * フィードアイコンつける
   * 404 ハンドリング
   * 編集履歴表示
   * タイトルの Page: 1 を Page: 1/200 のようにしたい
@@ -70,6 +70,9 @@ Welcome to the carte wiki!
   * wiki にも git みたいなタグをつけたい
 
 ## DONE
+
+* クライアント
+  * フィードアイコンつける
 
 ## CHOSE NOT TO DO
 
