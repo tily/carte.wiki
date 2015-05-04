@@ -12,6 +12,7 @@ Welcome to the carte wiki!
   * 項目
     * デザイン
     * メニュー表示を config.json で行えるように
+      * #/ でアクセスしたときのデフォルトのパラメーターをつけるのもやりたい
     * モデルのバリデーション
     * apple touch icon?
 * build, watch タスクを npm パッケージ側に埋め込む
