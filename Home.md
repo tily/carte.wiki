@@ -15,7 +15,6 @@ Welcome to the carte wiki!
       * #/ でアクセスしたときのデフォルトのパラメーターをつけるのもやりたい
     * モデルのバリデーション
     * apple touch icon?
-* build, watch タスクを npm パッケージ側に埋め込む
 * アイコンが public/images/icon.png 固定なのを直したい
 * 全カードの数をどこかに表示したい
 * バグ
@@ -69,6 +68,8 @@ Welcome to the carte wiki!
   * wiki にも git みたいなタグをつけたい
 
 ## DONE
+
+* build, watch タスクを npm パッケージ側に埋め込むように
 
 ## CHOSE NOT TO DO
 
