@@ -43,8 +43,6 @@ Welcome to the carte wiki!
   * more デザインカスタマイズ
   * Apple Touch アイコンつけたい
   * モデルのバリデーション設定を config に切り出す
-* リファクタリング
-  * pageParam のとかの関数、似たような処理が多い
 * ややたいへん
   * docker 対応
   * oembed 対応
