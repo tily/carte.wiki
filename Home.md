@@ -5,9 +5,17 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* config 切りだし
+  * デフォルト値
+    * carte/shared/default.json
+      * ユーザーの config.json とのマージが必要
+  * 項目
+    * デザイン
+    * メニュー表示を config.json で行えるように
+    * モデルのバリデーション
+    * apple touch icon?
 * build, watch タスクを npm パッケージ側に埋め込む
 * アイコンが public/images/icon.png 固定なのを直したい
-* config.json のデフォルト値を定義できるようにしたい
 * バグ
   * + ボタンがまだおかしいときある
   * タグが多すぎ、長すぎだと表示が乱れる
@@ -18,7 +26,6 @@ Welcome to the carte wiki!
   * サーバーサイド、regexp を /i で並び替えすべき
 * クライアント
   * css、cdn を使わないようにしたい
-  * メニュー表示を config.json で行えるように
   * バリデーションエラー時にブルブル震えるエフェクト
   * component に必要な props を定義する
   * 検索テキストをフォームに反映するように
@@ -36,10 +43,6 @@ Welcome to the carte wiki!
   * iPhone で左右の padding がせまい
   * markdown でリストをもう少し左に寄せたい
   * firefox でローディングアイコンがクルクル回らない
-* カスタマイズ
-  * more デザインカスタマイズ
-  * Apple Touch アイコンつけたい
-  * モデルのバリデーション設定を config に切り出す
 * ややたいへん
   * docker 対応
   * oembed 対応
