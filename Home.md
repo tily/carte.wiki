@@ -15,7 +15,7 @@ Welcome to the carte wiki!
       * #/ でアクセスしたときのデフォルトのパラメーターをつけるのもやりたい
     * モデルのバリデーション
     * apple touch icon?
-* アイコンが public/images/icon.png 固定なのを直したい
+    * アイコンが public/images/icon.png 固定なのを直したい
 * 全カードの数をどこかに表示したい
 * バグ
   * + ボタンがまだおかしいときある
