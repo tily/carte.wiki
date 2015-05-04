@@ -18,6 +18,7 @@ Welcome to the carte wiki!
     * apple touch icon?
     * アイコンが public/images/icon.png 固定なのを直したい
 * index.html とか css もクライアント側で出すようにしたい
+  * css、cdn を使わないようにしたい
 * 全カードの数をどこかに表示したい
 * バグ
   * タグが多すぎ、長すぎだと表示が乱れる
@@ -27,7 +28,6 @@ Welcome to the carte wiki!
 * サーバー
   * サーバーサイド、regexp を /i で並び替えすべき
 * クライアント
-  * css、cdn を使わないようにしたい
   * バリデーションエラー時にブルブル震えるエフェクト
   * component に必要な props を定義する
   * ログ出力まともに
