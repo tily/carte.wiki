@@ -35,7 +35,6 @@ Welcome to the carte wiki!
 * たいへんそう
   * マルチテナント化
   * ガチな pjax 対応 (twitter card とか対応できる)
-  * view を使い回すためにサーバーサイドも node.js にしたほうがよさそう
 * 応用
   * fort-da モード
     * タイトルまたは本文を隠してスライドショーするモード
