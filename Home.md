@@ -25,7 +25,6 @@ Welcome to the carte wiki!
 * サーバー
   * サーバーサイド、regexp を /i で並び替えすべき
 * クライアント
-  * バリデーションエラー時にブルブル震えるエフェクト
   * component に必要な props を定義する
   * ログ出力まともに
   * 作成・編集画面でのタグ補完
@@ -66,6 +65,7 @@ Welcome to the carte wiki!
     * CARTE_TITLE_MAX_LENGTH/CARTE_DESCRIPTION_MAX_LENGTH/CARTE_TAGS_MAX_SIZE/CARTE_TAG_MAX_LENGTH
 * クライアント
   * 1 度指定した tag, title が #/ に遷移しても残りつづけてしまうバグを修正
+  * バリデーションエラー時にブルブル震えるエフェクトを追加
 
 ## CHOSE NOT TO DO
 
