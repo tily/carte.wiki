@@ -2,7 +2,6 @@ Welcome to the carte wiki!
 
 ## TODO
 
-* アイコンに外部リンクが指定されていてもリロードが走ってしまう
 * アイコンが public/images/icon.png 固定なのを直したい
 * index.html とか css もクライアント側で出すようにしたい
 * apple touch icon
@@ -53,6 +52,7 @@ Welcome to the carte wiki!
 * クライアント
   * 1 度指定した tag, title が #/ に遷移しても残りつづけてしまうバグを修正
   * バリデーションエラー時にブルブル震えるエフェクトを追加
+  * icon_link に外部リンクが指定されていてもリロードが走ってしまうバグを修正
 
 ## CHOSE NOT TO DO
 
