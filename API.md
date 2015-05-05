@@ -11,11 +11,11 @@
 
 | Name    | Type   | Description
 |---------|--------|------------
-| title   | String | regexp to match card titles
-| content | String | regexp to match card contents
-| order   | String | sort order (desc, asc)
-| sort    | String | sort key (title, created_at, updated_at)
-| page    | String | page number to retrieve
+| title   | String | Regexp to match card titles
+| content | String | Regexp to match card contents
+| order   | String | Sort order (desc, asc)
+| sort    | String | Sort key (title, created_at, updated_at)
+| page    | String | Page number to retrieve
 
 **Response JSON**
 
@@ -43,7 +43,7 @@ POST /cards.json
 PUT /cards/:title.json
 ```
 
-#### Request JSON
+`Request JSON`
 
 | Name      | Type            | Description 
 |-----------|-----------------|-------------
@@ -51,7 +51,7 @@ PUT /cards/:title.json
 | content   | String          | content to update
 | tags      | Array of String | tags to update (not merged but overidden with the existing ones)
 
-#### Response JSON
+`Response JSON`
 
 ### List Tags
 
