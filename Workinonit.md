@@ -25,11 +25,10 @@ Welcome to the carte wiki!
   * iPhone で左右の padding がせまい
   * markdown でリストをもう少し左に寄せたい
   * firefox でローディングアイコンがクルクル回らない
-* ややたいへん
+* たいへんそう
   * docker 対応
   * oembed 対応
   * markdown プレビュー
-* たいへんそう
   * マルチテナント化
   * ガチな pjax 対応 (twitter card とか対応できる)
 * 応用
