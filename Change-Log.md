@@ -1,3 +1,10 @@
+## v0.0.13
+
+* 両方
+  * コンフィグ切り出し、default と custom のマージ
+* クライアント
+  * 設定項目 menu_items, default_query 追加
+
 ## v0.0.12
 
 * クライアント
