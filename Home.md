@@ -5,7 +5,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
-* 下をもう少しだけスペースが欲しい
+* 下にもう少しだけスペースが欲しい
 * 連続作成
 * タグ一覧、タグのリネーム
 * フィードの出力を markdown から HTML に変換
@@ -63,6 +63,10 @@ Welcome to the carte wiki!
 
 ## DONE
 
+* サーバー
+  * リンクがアクティブなときの色 (link_active_color) を config.json に指定できるように
+* クライアント
+  * 1 度指定した tag, title が #/ に遷移しても残りつづけてしまうバグを修正
 
 ## CHOSE NOT TO DO
 
