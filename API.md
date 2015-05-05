@@ -8,7 +8,7 @@
 GET /cards.json
 ```
 
-#### Params
+#### Request Params
 
 * title
   * regexp
@@ -41,10 +41,13 @@ GET /cards/:title/history.json
 POST /cards.json
 ```
 
-#### Body
+#### Request JSON
 
-* title
-* name
+| Name      | Type            | Description 
+|-----------|-----------------|-------------
+| title     | String          | new title to create
+| content   | String          | markdown text to create
+| tags      | Array of String | tags to create
 
 ### Update Card
 
@@ -52,13 +55,15 @@ POST /cards.json
 PUT /cards/:title.json
 ```
 
-#### JSON Fields
+#### Request JSON
 
 | Name      | Type            | Description 
 |-----------|-----------------|-------------
 | new_title | String          | new title to update
 | content   | String          | markdown text to update
 | tags      | Array of String | tags to update (not merged but overidden with the existing ones)
+
+#### Response JSON
 
 ### Feeds
 
