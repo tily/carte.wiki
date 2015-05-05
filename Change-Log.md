@@ -1,6 +1,6 @@
 Sorry, this page is currently in Japanese only.
 
-## v0.0.14
+## v0.0.14 (2015-05-05)
 
 * サーバー
   * リンクがアクティブなときの色 (link_active_color) を config.json に指定できるように
