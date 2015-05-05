@@ -1,6 +1,6 @@
 Carte provides simple JSON simple APIs and RSS feeds.
 
-## Table of Contents
+### Table of Contents
 
 * [`GET /cards.json`](#get-cardsjson)
 * [`GET /cards/:title.json`](#get-cards-titlejson)
