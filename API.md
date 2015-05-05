@@ -43,7 +43,7 @@
 
 **Example**
 
-### `POST /cards.json`
+## `POST /cards.json`
 
 **JSON Params**
 
@@ -53,7 +53,7 @@
 | content   | String          | content to create
 | tags      | Array of String | tags to create
 
-### `PUT /cards/:title.json`
+## `PUT /cards/:title.json`
 
 **Path Params**
 
@@ -71,7 +71,7 @@
 
 **Example**
 
-### `GET /tags.json`
+## `GET /tags.json`
 
 **Example**
 
