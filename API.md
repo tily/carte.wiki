@@ -3,6 +3,9 @@
 * [`GET /cards.json`](#get-cardsjson)
 * [`GET /cards/:title.json`](#get-cards-titlejson)
 * [`GET /cards/:title/history.json`](#get-cards-title-historyjson)
+* [`POST /cards.json`](#post-cardsjson)
+* [`PUT /cards/:title.json`](#post-cards-titlejson)
+* [`GET /tags.json`](#get-tagsjson)
 
 ## `GET /cards.json`
 
