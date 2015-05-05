@@ -41,7 +41,6 @@ Welcome to the carte wiki!
   * oembed 対応
   * markdown プレビュー
 * たいへんそう
-  * サーバーサイドを hubot + express にしたい
   * マルチテナント化
   * ガチな pjax 対応 (twitter card とか対応できる)
   * view を使い回すためにサーバーサイドも node.js にしたほうがよさそう
@@ -74,6 +73,7 @@ Welcome to the carte wiki!
 * BASIC 認証対応 -> 利用者側で対応すればよい
 * iPad から利用している場合は右下にページネートを表示しないほうがいい
 * タイトルの Page: 1 を Page: 1/200 のようにしたい
+* サーバーサイドを hubot + express にしたい
 
 ## LINK
 
