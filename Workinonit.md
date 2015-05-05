@@ -46,6 +46,8 @@ Welcome to the carte wiki!
 
 * サーバー
   * Gem のバージョンを package.json から読むように
+* クライアント
+  * css を cdn ではなく app.js に含めるように
 
 ## CHOSE NOT TO DO
 
