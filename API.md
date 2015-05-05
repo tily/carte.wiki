@@ -82,3 +82,5 @@
 (the same as [`GET /cards.json`](#get-cardsjson))
 
 **Example**
+
+see http://carte-sandbox.herokuapp.com/api/cards.xml?sort=updated_at&order=desc
