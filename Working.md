@@ -37,13 +37,10 @@ Welcome to the carte wiki!
   * ガチな pjax 対応 (twitter card とか対応できる)
   * view を使い回すためにサーバーサイドも node.js にしたほうがよさそう
 * 応用
-  * carte-francais で初級っぽい単語にタグをつけたい
   * quiz mode みたいのほしい
     * /quiz?(/ と同じパラメーター + 問題数) → 問題がはじまり、終わったら点数の採点
       * まずは content を隠して title をあてさせる、かな
   * カードゲームモード
-  * 忘れてそうな単語を忘却曲線にあわせて質問してくれるモード
-  * carte-server で全く別の UI を作る
 
 ## DONE
 
@@ -69,6 +66,9 @@ Welcome to the carte wiki!
 
 ## MEMO
 
+* carte-francais で初級っぽい単語にタグをつけたい
+* 忘れてそうな単語を忘却曲線にあわせて質問してくれるモード
+* carte-server で全く別の UI を作る
 * wiki にも git みたいなタグをつけたい
 * ...@props というのは何の記法？ → https://facebook.github.io/react/docs/reusable-components.html Transferring Props というのに書いてあった
 * [reactjs - React.jsでPropやStateを使ってComponent間のやりとりをする - Qiita](http://qiita.com/koba04/items/43200b6fd6e6f43f0d8d)
