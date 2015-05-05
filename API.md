@@ -10,20 +10,15 @@ GET /cards.json
 
 #### Request Params
 
-* title
-  * regexp
-* description
-  * regexp
-* order
-  * desc
-  * asc
-* sort
-  * title
-  * created_at
-  * updated_at
-* page
+| Name    | Type   | Description
+|---------|--------|------------
+| title   | String | regexp to match card titles
+| content | String | regexp to match card contents
+| order   | String | sort order (desc, asc)
+| sort    | String | sort key (title, created_at, updated_at)
+| page    | String | page number to retrieve
 
-#### response
+#### Response JSON
 
 #### sample 
 
@@ -46,7 +41,7 @@ POST /cards.json
 | Name      | Type            | Description 
 |-----------|-----------------|-------------
 | title     | String          | new title to create
-| content   | String          | markdown text to create
+| content   | String          | content to create
 | tags      | Array of String | tags to create
 
 ### Update Card
@@ -60,10 +55,12 @@ PUT /cards/:title.json
 | Name      | Type            | Description 
 |-----------|-----------------|-------------
 | new_title | String          | new title to update
-| content   | String          | markdown text to update
+| content   | String          | content to update
 | tags      | Array of String | tags to update (not merged but overidden with the existing ones)
 
 #### Response JSON
+
+### List Tags
 
 ### Feeds
 
