@@ -15,6 +15,7 @@
 |---------|--------|------------
 | title   | String | Regexp to match card titles
 | content | String | Regexp to match card contents
+| tags    | String | Tag list to match cards (separated with comma)
 | order   | String | Sort order (desc, asc)
 | sort    | String | Sort key (title, created_at, updated_at)
 | page    | String | Page number to retrieve
