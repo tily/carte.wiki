@@ -6,6 +6,7 @@ Welcome to the carte wiki!
 ## TODO
 
 * タグ一覧、タグのリネーム
+* フィードの出力を markdown から HTML に変換
 * config 切りだし
   * 項目
     * デザイン
