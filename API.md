@@ -53,6 +53,12 @@
 
 ### `PUT /cards/:title.json`
 
+**Path Params**
+
+| Name    | Type   | Description
+|---------|--------|------------
+| title   | String | Title to retrieve
+
 **JSON Params**
 
 | Name      | Type            | Description 
@@ -65,4 +71,4 @@
 
 ### `GET /tags.json`
 
-### Feeds
+**Example**
