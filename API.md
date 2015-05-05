@@ -6,8 +6,7 @@
 
 ## `GET /cards.json`
 
-
-**Request Params**
+**Query Params**
 
 | Name    | Type   | Description
 |---------|--------|------------
@@ -17,19 +16,31 @@
 | sort    | String | Sort key (title, created_at, updated_at)
 | page    | String | Page number to retrieve
 
-**Response JSON**
+**Example**
 
 ## `GET /cards/:title.json`
 
+**Path Params**
+
+| Name    | Type   | Description
+|---------|--------|------------
+| title   | String | Title to retrieve
+
+**Example**
+
 ## `GET /cards/:title/history.json`
 
-### Create Card
+**Path Params**
 
-```
-POST /cards.json
-```
+| Name    | Type   | Description
+|---------|--------|------------
+| title   | String | Title to retrieve
 
-#### Request JSON
+**Example**
+
+### `POST /cards.json`
+
+**JSON Params**
 
 | Name      | Type            | Description 
 |-----------|-----------------|-------------
@@ -37,13 +48,9 @@ POST /cards.json
 | content   | String          | content to create
 | tags      | Array of String | tags to create
 
-### Update Card
+### `PUT /cards/:title.json`
 
-```
-PUT /cards/:title.json
-```
-
-`Request JSON`
+**JSON Params**
 
 | Name      | Type            | Description 
 |-----------|-----------------|-------------
@@ -51,9 +58,8 @@ PUT /cards/:title.json
 | content   | String          | content to update
 | tags      | Array of String | tags to update (not merged but overidden with the existing ones)
 
-`Response JSON`
+**Example**
 
-### List Tags
+### `GET /tags.json`
 
 ### Feeds
-
