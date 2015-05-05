@@ -36,8 +36,6 @@ Welcome to the carte wiki!
   * マルチテナント化
   * ガチな pjax 対応 (twitter card とか対応できる)
   * view を使い回すためにサーバーサイドも node.js にしたほうがよさそう
-  * 画像をアップロードできるようにする
-    * s3 つかってオブジェクトのパスをカードのレコードに保存
 * 応用
   * carte-francais で初級っぽい単語にタグをつけたい
   * quiz mode みたいのほしい
@@ -69,6 +67,8 @@ Welcome to the carte wiki!
 * サーバーサイドを hubot + express にしたい
 * サーバーサイド、regexp を /i で並び替えすべき
   * mongo の仕様的に難しい
+* 画像をアップロードできるようにする、s3 つかってオブジェクトのパスをカードのレコードに保存
+  * 普通に tumblr とか gyazo の画像 URL を貼るでいいんじゃないか…
 
 ## MEMO
 
