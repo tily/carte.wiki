@@ -46,7 +46,19 @@ POST /cards.json
 * title
 * name
 
-### Update Cards
+### Update Card
+
+```
+PUT /cards/:title.json
+```
+
+#### JSON Fields
+
+Name      | Type            | Description 
+----------+-----------------+-------------
+new_title | String          | new title to update
+content   | String          | markdown text to update
+tags      | Array of String | tags to update (not merged but overidden with the existing ones)
 
 ### Feeds
 
