@@ -16,8 +16,6 @@ Welcome to the carte wiki!
 * バグ
   * タグが多すぎ、長すぎだと表示が乱れる
   * タイトルが長い場合に、タグの表示が下に寄ってしまうことあり
-  * ページ数が多い場合にページネートリンクが乱れる (cartes-francais)
-    * markdown 対応を入れたらなんか carte-francais がおかしくなった
 * クライアント
   * component に必要な props を定義する
   * ログ出力まともに
