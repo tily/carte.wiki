@@ -2,7 +2,6 @@ Welcome to the carte wiki!
 
 ## TODO
 
-* force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
 * アイコンが public/images/icon.png 固定なのを直したい
 * index.html もクライアント側で出すようにしたい
 * apple touch icon
@@ -11,6 +10,7 @@ Welcome to the carte wiki!
   * component に必要な props を定義する
   * ログ出力まともに
 * ちょっとした改善
+  * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
   * 下にもう少しだけスペースが欲しい
   * 全カードの数をどこかに表示したい
   * 連続作成
