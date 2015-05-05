@@ -1,4 +1,4 @@
-Carte provides simple JSON simple APIs and RSS feeds.
+Carte server provides JSON APIs and RSS feeds.
 
 ### Table of Contents
 
