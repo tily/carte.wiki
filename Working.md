@@ -2,7 +2,6 @@ Welcome to the carte wiki!
 
 ## TODO
 
-* Gem のバージョンを package.json から読むようにするといいんじゃないか
 * エラー表示/ローディング表示の component 化
 * アイコンが public/images/icon.png 固定なのを直したい
 * index.html とか css もクライアント側で出すようにしたい
@@ -44,6 +43,9 @@ Welcome to the carte wiki!
     * タブレット/iPad で使えるようにすると楽しそう
 
 ## DONE
+
+* サーバー
+  * Gem のバージョンを package.json から読むように
 
 ## CHOSE NOT TO DO
 
