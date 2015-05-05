@@ -18,7 +18,6 @@ Welcome to the carte wiki!
   * ページ数が多い場合にページネートリンクが乱れる (cartes-francais)
     * markdown 対応を入れたらなんか carte-francais がおかしくなった
 * サーバー
-  * サーバーサイド、regexp を /i で並び替えすべき
 * クライアント
   * component に必要な props を定義する
   * ログ出力まともに
@@ -69,6 +68,8 @@ Welcome to the carte wiki!
 * iPad から利用している場合は右下にページネートを表示しないほうがいい
 * タイトルの Page: 1 を Page: 1/200 のようにしたい
 * サーバーサイドを hubot + express にしたい
+* サーバーサイド、regexp を /i で並び替えすべき
+  * mongo の仕様的に難しい
 
 ## MEMO
 
