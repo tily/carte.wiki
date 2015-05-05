@@ -65,6 +65,8 @@ Welcome to the carte wiki!
 
 * サーバー
   * リンクがアクティブなときの色 (link_active_color) を config.json に指定できるように
+  * モデルのバリデーションを環境変数で指定できるように
+    * CARTE_TITLE_MAX_LENGTH/CARTE_DESCRIPTION_MAX_LENGTH/CARTE_TAGS_MAX_SIZE/CARTE_TAG_MAX_LENGTH
 * クライアント
   * 1 度指定した tag, title が #/ に遷移しても残りつづけてしまうバグを修正
 
