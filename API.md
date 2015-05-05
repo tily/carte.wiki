@@ -1,3 +1,5 @@
+Carte provides some simple JSON simple API and RSS feeds.
+
 ## Table of Contents
 
 * [`GET /cards.json`](#get-cardsjson)
