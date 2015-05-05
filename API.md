@@ -17,17 +17,11 @@
 | sort    | String | sort key (title, created_at, updated_at)
 | page    | String | page number to retrieve
 
-#### Response JSON
+**Response JSON**
 
-#### sample 
+## `GET /cards/:title.json`
 
-## get card
-
-GET /cards/:title.json
-
-## get card history
-
-GET /cards/:title/history.json
+## `GET /cards/:title/history.json`
 
 ### Create Card
 
