@@ -7,13 +7,13 @@ Welcome to the carte wiki!
 * index.html もクライアント側で出すようにしたい
 * apple touch icon
 * 背景色、文字色カスタマイズ (ヘッダ部分、カード内、カード外)
-* 下にもう少しだけスペースが欲しい
-* 連続作成
-* 全カードの数をどこかに表示したい
 * クライアント
   * component に必要な props を定義する
   * ログ出力まともに
-* スタイル
+* ちょっとした改善
+  * 下にもう少しだけスペースが欲しい
+  * 全カードの数をどこかに表示したい
+  * 連続作成
   * タグが多すぎ、長すぎだと表示が乱れる
   * タイトルが長い場合に、タグの表示が下に寄ってしまうことあり
   * タグのスタイルもう少し分かりやすく
@@ -21,12 +21,6 @@ Welcome to the carte wiki!
   * iPhone で左右の padding がせまい
   * markdown でリストをもう少し左に寄せたい
   * firefox でローディングアイコンがクルクル回らない
-* たいへんそう
-  * docker 対応
-  * markdown プレビュー
-  * oembed 対応
-  * マルチテナント化
-  * ガチな pjax 対応 (twitter card とか対応できる)
 * 新機能
   * 検索フォームおよび作成・編集画面でのタグ補完
   * fort-da モード
@@ -42,6 +36,12 @@ Welcome to the carte wiki!
       * まずは content を隠して title をあてさせる、かな
   * カードゲームモード
     * タブレット/iPad で使えるようにすると楽しそう
+* たいへんそう
+  * docker 対応
+  * markdown プレビュー
+  * oembed 対応
+  * マルチテナント化
+  * ガチな pjax 対応 (twitter card とか対応できる)
 
 ## DONE
 
