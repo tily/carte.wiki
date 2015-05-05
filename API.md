@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* [`GET /cards.json`](#get-cards-json)
+* [`GET /cards.json`](#get-cardsjson)
 
 ## `GET /cards.json`
 
