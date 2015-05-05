@@ -96,3 +96,4 @@ Welcome to the carte wiki!
 * [browserify-css](https://www.npmjs.com/package/browserify-css)
 * [caching - Disabling Chrome cache for website development - Stack Overflow](http://stackoverflow.com/questions/5690269/disabling-chrome-cache-for-website-development)
   * devtools でのキャッシュ有効/無効きりかえ
+* [daneden/animate.css](https://github.com/daneden/animate.css)
