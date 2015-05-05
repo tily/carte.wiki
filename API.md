@@ -1,8 +1,11 @@
 ## Table of Contents
 
 * [`GET /cards.json`](#get-cardsjson)
+* [`GET /cards/:title.json`](#get-cards-titlejson)
+* [`GET /cards/:title/history.json`](#get-cards-title-historyjson)
 
 ## `GET /cards.json`
+
 
 **Request Params**
 
