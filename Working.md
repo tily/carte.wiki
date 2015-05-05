@@ -2,9 +2,9 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* アイコンに外部リンクが指定されていてもリロードが走ってしまう
 * アイコンが public/images/icon.png 固定なのを直したい
 * index.html とか css もクライアント側で出すようにしたい
-* アイコンに外部リンクが指定されていてもリロードが走ってしまう
 * apple touch icon
 * 背景色、文字色カスタマイズ
 * 下にもう少しだけスペースが欲しい
