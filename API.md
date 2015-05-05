@@ -74,3 +74,5 @@
 ### `GET /tags.json`
 
 **Example**
+
+## `GET /cards.xml` (RSS Feeds)
