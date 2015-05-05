@@ -1,3 +1,17 @@
+Sorry, this page is currently in Japanese only.
+
+## v0.0.14
+
+* サーバー
+  * リンクがアクティブなときの色 (link_active_color) を config.json に指定できるように
+  * モデルのバリデーションを環境変数で指定できるように
+    * CARTE_TITLE_MAX_LENGTH/CARTE_DESCRIPTION_MAX_LENGTH/CARTE_TAGS_MAX_SIZE/CARTE_TAG_MAX_LENGTH
+  * フィードのカード内容の出力を markdown から HTML に変換
+* クライアント
+  * 1 度指定した tag, title が #/ に遷移しても残りつづけてしまうバグを修正
+  * バリデーションエラー時にブルブル震えるエフェクトを追加
+  * icon_link に外部リンクが指定されていてもリロードが走ってしまうバグを修正
+
 ## v0.0.13
 
 * 両方
