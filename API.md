@@ -8,7 +8,7 @@
 
 ### `GET /cards.json`
 
-*Request Params*
+**Request Params**
 
 | Name    | Type   | Description
 |---------|--------|------------
