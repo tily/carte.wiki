@@ -44,9 +44,6 @@ Welcome to the carte wiki!
   * カードゲームモード
   * 忘れてそうな単語を忘却曲線にあわせて質問してくれるモード
   * carte-server で全く別の UI を作る
-  * carte-heaven のリンクの色を岩波文庫のピンク色にする
-* 意味不明
-  * wiki にも git みたいなタグをつけたい
 
 ## DONE
 
@@ -72,6 +69,7 @@ Welcome to the carte wiki!
 
 ## MEMO
 
+* wiki にも git みたいなタグをつけたい
 * ...@props というのは何の記法？ → https://facebook.github.io/react/docs/reusable-components.html Transferring Props というのに書いてあった
 * [reactjs - React.jsでPropやStateを使ってComponent間のやりとりをする - Qiita](http://qiita.com/koba04/items/43200b6fd6e6f43f0d8d)
   * "Componentを設計する時はまずPropとしてI/Fを考えて、そのComponentが管理すべき値で変更されるものをStateとして定義します。 / つまりComponent間での親子の関係を意識して、親がStateを持っていて子にPropとして渡すというのが基本になります。（子は使うだけで管理しているのは親）"
