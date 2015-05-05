@@ -2,11 +2,7 @@
 
 * [`GET /cards.json`](#get-cards-json)
 
-## Common Errors
-
-## Actions
-
-### `GET /cards.json`
+## `GET /cards.json`
 
 **Request Params**
 
