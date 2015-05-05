@@ -72,6 +72,20 @@ Welcome to the carte wiki!
 * タイトルの Page: 1 を Page: 1/200 のようにしたい
 * サーバーサイドを hubot + express にしたい
 
+## MEMO
+
+* ...@props というのは何の記法？ → https://facebook.github.io/react/docs/reusable-components.html Transferring Props というのに書いてあった
+* [reactjs - React.jsでPropやStateを使ってComponent間のやりとりをする - Qiita](http://qiita.com/koba04/items/43200b6fd6e6f43f0d8d)
+  * "Componentを設計する時はまずPropとしてI/Fを考えて、そのComponentが管理すべき値で変更されるものをStateとして定義します。 / つまりComponent間での親子の関係を意識して、親がStateを持っていて子にPropとして渡すというのが基本になります。（子は使うだけで管理しているのは親）"
+* browserify の require で正しいパスを指定しているのに {} が返ってくる
+  * 循環参照が原因だった ([javascript - Browserify require returns an empty object - Stack Overflow](http://stackoverflow.com/questions/26445828/browserify-require-returns-an-empty-object))
+* [react-bootstrap ModalTrigger doesn't hide when the parent element is unmounted - Stack Overflow](http://stackoverflow.com/questions/28611583/react-bootstrap-modaltrigger-doesnt-hide-when-the-parent-element-is-unmounted)
+  * "Turns out it was a misuse of React's "key" property. We gave the mapped objects integer keys, so when the render was called again, the same initial keys were given, which is why React thought it should reuse the same DOM element."
+* carte という辞書のような Wiki のような情報カードのような Web アプリケーションを作っている
+* contextualization
+* bootstrap のリンクのスタイルの上書き、!important を指定するといいっぽい
+* Backbone.history.start() はトップの component の componentDidMount の中でやるとうまくいった
+
 ## LINK
 
 * [detect ipad/iphone webview via javascript - Stack Overflow](http://stackoverflow.com/questions/4460205/detect-ipad-iphone-webview-via-javascript)
