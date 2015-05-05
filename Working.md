@@ -6,12 +6,10 @@ Welcome to the carte wiki!
 * 連続作成
 * タグ一覧、タグのリネーム
 * フィードの出力を markdown から HTML に変換
-* config 切りだし
-  * 背景色、文字色
-  * アイコンが public/images/icon.png 固定なのを直したい
+* 背景色、文字色カスタマイズ
+* アイコンが public/images/icon.png 固定なのを直したい
 * index.html とか css もクライアント側で出すようにしたい
-  * css、cdn を使わないようにしたい
-  * apple touch icon?
+* apple touch icon
 * 全カードの数をどこかに表示したい
 * バグ
   * アイコンに外部リンクが指定されていてもリロードが走ってしまう
