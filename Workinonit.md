@@ -2,6 +2,8 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* config
+  * root_dir = public, root_path = /
 * アイコンが public/images/icon.png 固定なのを直したい
 * index.html もクライアント側で出すようにしたい
 * apple touch icon
