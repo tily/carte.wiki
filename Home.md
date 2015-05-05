@@ -10,10 +10,8 @@ Welcome to the carte wiki!
 * タグ一覧、タグのリネーム
 * フィードの出力を markdown から HTML に変換
 * config 切りだし
-  * 項目
-    * デザイン
-    * モデルのバリデーション
-    * アイコンが public/images/icon.png 固定なのを直したい
+  * 背景色、文字色
+  * アイコンが public/images/icon.png 固定なのを直したい
 * index.html とか css もクライアント側で出すようにしたい
   * css、cdn を使わないようにしたい
   * apple touch icon?
