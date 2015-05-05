@@ -5,7 +5,7 @@ Welcome to the carte wiki!
 * アイコンが public/images/icon.png 固定なのを直したい
 * index.html とか css もクライアント側で出すようにしたい
 * apple touch icon
-* 背景色、文字色カスタマイズ
+* 背景色、文字色カスタマイズ (ヘッダ部分、カード内、カード外)
 * 下にもう少しだけスペースが欲しい
 * 連続作成
 * タグ一覧、タグのリネーム
