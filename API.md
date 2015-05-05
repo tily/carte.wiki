@@ -1,3 +1,7 @@
+## Table of Contents
+
+* (`GET /cards.json`)[#get-cards-json]
+
 ## Common Errors
 
 ## Actions
