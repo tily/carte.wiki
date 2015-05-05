@@ -27,8 +27,8 @@ Welcome to the carte wiki!
   * firefox でローディングアイコンがクルクル回らない
 * たいへんそう
   * docker 対応
-  * oembed 対応
   * markdown プレビュー
+  * oembed 対応
   * マルチテナント化
   * ガチな pjax 対応 (twitter card とか対応できる)
 * 応用
