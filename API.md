@@ -25,6 +25,57 @@ Carte server provides JSON APIs and RSS Feeds.
 
 **Example**
 
+```
+GET /cards.json?sort=name&order=asc&title=aime
+```
+
+```
+{
+  "cards": [
+    {
+      "id": 28351,
+      "title": "vraiment\r",
+      "content": "本当に\r",
+      "version": 1,
+      "tags": [
+
+      ]
+    },
+    {
+      "id": 1113,
+      "title": "aimer",
+      "content": "[love, like]愛する,好む,...したい【用例】Les Anglais aiment les chiens. / J'aimerais vous revoir bientôt.",
+      "version": 1,
+      "tags": [
+
+      ]
+    },
+    {
+      "id": 1114,
+      "title": "aimer bien",
+      "content": "いい人だと思う【用例】Je l'aime bien. Je l'aime beaucoup même. — Ah bon !  Alors tu l'aimes tout court ? — Mais non ! c'est juste un copain.",
+      "version": 1,
+      "tags": [
+
+      ]
+    },
+    {
+      "id": 10631,
+      "title": "essaimer",
+      "content": "支店を出す",
+      "version": 1,
+      "tags": [
+
+      ]
+    }
+  ],
+  "page": {
+    "current": 1,
+    "total": 1
+  }
+}
+```
+
 ## `GET /cards/:title.json`
 
 **Path Params**
