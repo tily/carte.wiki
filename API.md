@@ -1,6 +1,6 @@
 ## Common Errors
 
-## APIs
+## Actions
 
 ### Search Cards
 
