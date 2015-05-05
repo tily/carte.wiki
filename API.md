@@ -76,3 +76,9 @@
 **Example**
 
 ## `GET /cards.xml` (RSS Feeds)
+
+**Query Params**
+
+(the same as [`GET /cards.json`](#get-cardsjson))
+
+**Example**
