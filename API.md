@@ -75,6 +75,26 @@
 
 **Example**
 
+```
+GET /tags.json
+
+{
+    "tags": [
+        {
+            "count": 5,
+            "name": "book"
+        },
+        {
+            "count": 12,
+            "name": "earth"
+        },
+        {
+            "count": 1,
+            "name": "fashion"
+        }
+}
+```
+
 ## `GET /cards.xml` (RSS Feeds)
 
 **Query Params**
