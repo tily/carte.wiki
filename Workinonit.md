@@ -3,7 +3,6 @@ Welcome to the carte wiki!
 ## TODO
 
 * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
-* エラー表示/ローディング表示の component 化
 * アイコンが public/images/icon.png 固定なのを直したい
 * index.html もクライアント側で出すようにしたい
 * apple touch icon
@@ -48,6 +47,8 @@ Welcome to the carte wiki!
   * Gem のバージョンを package.json から読むように
 * クライアント
   * css を cdn ではなく app.js に含めるように
+  * ビルド時に public フォルダへフォントをコピーするように
+  * ローディング表示・エラー表示を react component に共通化
 
 ## CHOSE NOT TO DO
 
