@@ -79,19 +79,20 @@
 GET /tags.json
 
 {
-    "tags": [
-        {
-            "count": 5,
-            "name": "book"
-        },
-        {
-            "count": 12,
-            "name": "earth"
-        },
-        {
-            "count": 1,
-            "name": "fashion"
-        }
+  "tags": [
+    {
+      "count": 5,
+      "name": "book"
+    },
+    {
+      "count": 12,
+      "name": "earth"
+    },
+    {
+      "count": 1,
+      "name": "fashion"
+    }
+  ]
 }
 ```
 
