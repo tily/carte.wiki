@@ -4,7 +4,7 @@ Welcome to the carte wiki!
 
 * エラー表示/ローディング表示の component 化
 * アイコンが public/images/icon.png 固定なのを直したい
-* index.html とか css もクライアント側で出すようにしたい
+* index.html もクライアント側で出すようにしたい
 * apple touch icon
 * 背景色、文字色カスタマイズ (ヘッダ部分、カード内、カード外)
 * 下にもう少しだけスペースが欲しい
