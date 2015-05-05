@@ -6,6 +6,7 @@
 * [`POST /cards.json`](#post-cardsjson)
 * [`PUT /cards/:title.json`](#post-cards-titlejson)
 * [`GET /tags.json`](#get-tagsjson)
+* [`GET /cards.xml`(RSS Feeds)](#get-cardsxml-rss-feeds)
 
 ## `GET /cards.json`
 
