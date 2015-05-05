@@ -2,6 +2,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
 * エラー表示/ローディング表示の component 化
 * アイコンが public/images/icon.png 固定なのを直したい
 * index.html もクライアント側で出すようにしたい
