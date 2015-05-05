@@ -2,7 +2,6 @@ Welcome to the carte wiki!
 
 ## TODO
 
-* フィードの出力を markdown から HTML に変換
 * アイコンが public/images/icon.png 固定なのを直したい
 * index.html とか css もクライアント側で出すようにしたい
 * アイコンに外部リンクが指定されていてもリロードが走ってしまう
@@ -50,6 +49,7 @@ Welcome to the carte wiki!
   * リンクがアクティブなときの色 (link_active_color) を config.json に指定できるように
   * モデルのバリデーションを環境変数で指定できるように
     * CARTE_TITLE_MAX_LENGTH/CARTE_DESCRIPTION_MAX_LENGTH/CARTE_TAGS_MAX_SIZE/CARTE_TAG_MAX_LENGTH
+  * フィードのカード内容の出力を markdown から HTML に変換
 * クライアント
   * 1 度指定した tag, title が #/ に遷移しても残りつづけてしまうバグを修正
   * バリデーションエラー時にブルブル震えるエフェクトを追加
