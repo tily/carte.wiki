@@ -3,8 +3,6 @@ Welcome to the carte wiki!
 ## TODO
 
 * アイコンが public/images/icon.png 固定なのを直したい
-* index.html もクライアント側で出すようにしたい
-* apple touch icon
 * 背景色、文字色カスタマイズ (ヘッダ部分、カード内、カード外)
 * クライアント
   * component に必要な props を定義する
@@ -47,10 +45,13 @@ Welcome to the carte wiki!
 
 * サーバー
   * Gem のバージョンを package.json から読むように
+  * /api ではなく / から API を提供するように
 * クライアント
   * css を cdn ではなく app.js に含めるように
   * ビルド時に public フォルダへフォントをコピーするように
   * ローディング表示・エラー表示を react component に共通化
+  * html をクライアントサイドでビルドするように
+  * config.json で apple touch icon を指定できるように
 
 ## CHOSE NOT TO DO
 
