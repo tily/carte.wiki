@@ -1,3 +1,5 @@
+* [gruntからgulpに乗り換えることにした - Qiita](http://qiita.com/yuku_t/items/dce7214f153173493315#2-1)
+* [hparra/gulp-rename](https://github.com/hparra/gulp-rename)
 * [CSS inside a template ('style' tag) · Issue #102 · mquandalle/meteor-jade](https://github.com/mquandalle/meteor-jade/issues/102)
 * [extend](https://www.npmjs.com/package/extend)
 * [gulp-jade](https://www.npmjs.com/package/gulp-jade)
