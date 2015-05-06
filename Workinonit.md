@@ -4,7 +4,7 @@ Welcome to the carte wiki!
 
 * 左右ボタンで次ページ前ページ移動
 * infinite paging / autopagerize
-* 再び app.js キャッシュ && gzip 圧縮
+* 再び app.js キャッシュ & gzip 圧縮
 * 背景色、文字色カスタマイズ (ヘッダ部分、カード内、カード外)
 * クライアント
   * component に必要な props を定義する
