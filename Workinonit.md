@@ -2,6 +2,8 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* 左右ボタンで次ページ前ページ移動
+* autopagerize
 * 再び app.js キャッシュ && gzip 圧縮
 * 背景色、文字色カスタマイズ (ヘッダ部分、カード内、カード外)
 * クライアント
