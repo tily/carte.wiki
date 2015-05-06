@@ -2,7 +2,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
-* 再び app.js キャッシュ
+* 再び app.js キャッシュ && gzip 圧縮
 * 背景色、文字色カスタマイズ (ヘッダ部分、カード内、カード外)
 * クライアント
   * component に必要な props を定義する
