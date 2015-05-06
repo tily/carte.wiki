@@ -2,7 +2,8 @@ Sorry, this page is currently in Japanese only.
 
 ## v0.0.18 (2015-05-06)
 
-* タイトルとスタイルの微調整
+* クライアント
+  * タイトルとスタイルの微調整
 
 ## v0.0.17 (2015-05-06)
 
