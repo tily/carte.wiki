@@ -2,7 +2,6 @@ Welcome to the carte wiki!
 
 ## TODO
 
-* アイコンが public/images/icon.png 固定なのを直したい
 * 背景色、文字色カスタマイズ (ヘッダ部分、カード内、カード外)
 * クライアント
   * component に必要な props を定義する
@@ -52,6 +51,7 @@ Welcome to the carte wiki!
   * ローディング表示・エラー表示を react component に共通化
   * html をクライアントサイドでビルドするように
   * config.json で apple touch icon を指定できるように
+  * config.json でアイコンのパスを指定できるように
 
 ## CHOSE NOT TO DO
 
