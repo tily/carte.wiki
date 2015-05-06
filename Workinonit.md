@@ -42,16 +42,7 @@ Welcome to the carte wiki!
 
 ## DONE
 
-* サーバー
-  * Gem のバージョンを package.json から読むように
-  * /api ではなく / から API を提供するように
-* クライアント
-  * css を cdn ではなく app.js に含めるように
-  * ビルド時に public フォルダへフォントをコピーするように
-  * ローディング表示・エラー表示を react component に共通化
-  * html をクライアントサイドでビルドするように
-  * config.json で apple touch icon を指定できるように
-  * config.json でアイコンのパスを指定できるように
+
 
 ## CHOSE NOT TO DO
 
