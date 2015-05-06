@@ -1,3 +1,4 @@
+* [extend](https://www.npmjs.com/package/extend)
 * [gulp-jade](https://www.npmjs.com/package/gulp-jade)
 * [reactjs - React.jsでPropやStateを使ってComponent間のやりとりをする - Qiita](http://qiita.com/koba04/items/43200b6fd6e6f43f0d8d)
 * [detect ipad/iphone webview via javascript - Stack Overflow](http://stackoverflow.com/questions/4460205/detect-ipad-iphone-webview-via-javascript)
