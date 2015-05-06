@@ -2,6 +2,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* カードの高さを設定ファイルに切り出す (?)
 * 左右ボタンで次ページ前ページ移動
 * infinite paging / autopagerize
 * 再び app.js キャッシュ & gzip 圧縮
