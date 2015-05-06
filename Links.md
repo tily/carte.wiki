@@ -1,3 +1,4 @@
+* [CSS inside a template ('style' tag) · Issue #102 · mquandalle/meteor-jade](https://github.com/mquandalle/meteor-jade/issues/102)
 * [extend](https://www.npmjs.com/package/extend)
 * [gulp-jade](https://www.npmjs.com/package/gulp-jade)
 * [reactjs - React.jsでPropやStateを使ってComponent間のやりとりをする - Qiita](http://qiita.com/koba04/items/43200b6fd6e6f43f0d8d)
