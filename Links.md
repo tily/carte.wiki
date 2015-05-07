@@ -1,3 +1,5 @@
+* [Herokuで何か(Node.jsとか)とPhantomJSをつかう方法 - Qiita](http://qiita.com/imaimiami/items/27adefc4745e9b0da22e)
+  * heroku-buildpack-multi
 * [Copy directory to other directory at Docker using ADD command - Stack Overflow](http://stackoverflow.com/questions/26504846/copy-directory-to-other-directory-at-docker-using-add-command "Copy directory to other directory at Docker using ADD command - Stack Overflow")
 * [Dockerを使ってWebアプリケーションをデプロイする - Qiita](http://qiita.com/ka2n/items/9659cb2b083ab7dcd844)
 * [rack でカレントディレクトリを公開する - tricknotesのぼうけんのしょ](http://tricknotes.hateblo.jp/entry/20110727/p1)
