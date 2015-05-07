@@ -4,6 +4,7 @@ Welcome to the carte wiki!
 
 * random とかのフィードの URL が出ない
 * phonegap で iPhone アプリ化
+* show でいくつかのモードを選べるようにする (atoz, lefts, rights, を atoz,latest,順に並べられるように)
 * ページネートのところのページ数のところの幅を設定ファイルに切り出す
 * タグの表示をもう少し上に
 * タイトルにルビをつけたい
