@@ -24,7 +24,6 @@ Welcome to the carte wiki!
   * タイトルが長い場合に、タグの表示が下に寄ってしまうことあり
   * タグのスタイルもう少し分かりやすく
   * iPhone のカード追加ボタンが変な位置にある
-  * iPhone で左右の padding がせまい
   * markdown でリストをもう少し左に寄せたい
   * firefox でローディングアイコンがクルクル回らない
 * 新機能
@@ -51,6 +50,8 @@ Welcome to the carte wiki!
 
 ## DONE
 
+* クライアント
+  * iPhone で見たときにも左右に適切なパディングを設定
 
 
 ## CHOSE NOT TO DO
