@@ -2,6 +2,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* スタイルをスタイルシートに切り出す
 * random とかのフィードの URL が出ない
 * phonegap で iPhone アプリ化
 * show でいくつかのモードを選べるようにする (atoz, lefts, rights, を atoz,latest,順に並べられるように)
