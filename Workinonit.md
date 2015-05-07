@@ -2,6 +2,8 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* client のモデルを他のアプリケーションから require できるように
+  * buildscript を require 'carte-clinet' ではなく require('carte-client').tasks にしたい
 * {"words": [], "pagination": {current_page, total_pages, total_entries}}
 * heroku の buildpack を使って public 配下をコミットしないようにできないか？
 * menu と pagination が離れているのがつらい
