@@ -64,10 +64,6 @@ Welcome to the carte wiki!
 
 ## DONE
 
-* クライアント
-  * iPhone で見たときにも左右に適切なパディングを設定
-  * タグの表示が下に寄りすぎていたのを修正
-  * カード内のリストの左パディングを適切な値に
 
 ## CHOSE NOT TO DO
 
