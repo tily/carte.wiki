@@ -2,6 +2,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* {"words": [], "pagination": {current_page, total_pages, total_entries}}
 * heroku の buildpack を使って public 配下をコミットしないようにできないか？
 * menu と pagination が離れているのがつらい
 * collapse 再チャレンジ
