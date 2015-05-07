@@ -2,6 +2,8 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* random とかのフィードの URL が出ない
+* phonegap で iPhone アプリ化
 * ページネートのところのページ数のところの幅を設定ファイルに切り出す
 * タグの表示をもう少し上に
 * タイトルにルビをつけたい
