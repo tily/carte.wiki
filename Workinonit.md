@@ -67,6 +67,8 @@ Welcome to the carte wiki!
 
 ## MEMO
 
+* trello, google keep
+  * trello や google keep があるから、自分は天国を作るための UI を開発することに集中していい
 * carte-francais で初級っぽい単語にタグをつけたい
 * 忘れてそうな単語を忘却曲線にあわせて質問してくれるモード
 * carte-server で全く別の UI を作る
