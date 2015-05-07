@@ -2,6 +2,9 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* heroku の buildpack を使って public 配下をコミットしないようにできないか？
+* menu と pagination が離れているのがつらい
+* collapse 再チャレンジ
 * スタイルをスタイルシートに切り出す
 * random とかのフィードの URL が出ない
 * phonegap で iPhone アプリ化
