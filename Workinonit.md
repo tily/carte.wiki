@@ -18,6 +18,7 @@ Welcome to the carte wiki!
   * {"words": [], "pagination": {current_page, total_pages, total_entries}}
   * _id を出さない
 * カードの高さを設定ファイルに切り出す (?)
+  * UI で設定できるようにして cookie に切り出してもいいかも
 * 左右ボタンで次ページ前ページ移動
 * infinite paging / autopagerize
 * 再び app.js キャッシュ & gzip 圧縮
