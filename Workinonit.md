@@ -53,12 +53,6 @@ Welcome to the carte wiki!
   * カードゲームモード
     * タブレット/iPad で使えるようにすると楽しそう
 * たいへんそう
-  * docker 対応
-    * -l で他のコンテナとリンクさせるやつ
-    * docker-passenger つかう？
-    * gulp build のためだけに docker イメージに含めるべきか？
-    * https://registry.hub.docker.com/_/mongo/
-    * CARTE_MONGO_URL を読むようにする
   * markdown プレビュー
   * oembed 対応
   * マルチテナント化
@@ -68,6 +62,8 @@ Welcome to the carte wiki!
 
 * クライアント
   * firefox でカード追加・更新時に event is not defined が出てしまうバグを修正
+* 両方
+  * docker 対応
 
 ## CHOSE NOT TO DO
 
