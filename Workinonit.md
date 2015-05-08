@@ -60,10 +60,6 @@ Welcome to the carte wiki!
 
 ## DONE
 
-* クライアント
-  * firefox でカード追加・更新時に event is not defined が出てしまうバグを修正
-* 両方
-  * docker 対応
 
 ## CHOSE NOT TO DO
 
