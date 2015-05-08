@@ -66,6 +66,8 @@ Welcome to the carte wiki!
 
 ## DONE
 
+* クライアント
+  * firefox でカード追加・更新時に event is not defined が出てしまうバグを修正
 
 ## CHOSE NOT TO DO
 
