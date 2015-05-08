@@ -80,6 +80,7 @@ Welcome to the carte wiki!
 
 ## MEMO
 
+* mac、boot2docker ip
 * trello, google keep
   * trello や google keep があるから、自分は天国を作るための UI を開発することに集中していい
 * carte-francais で初級っぽい単語にタグをつけたい
