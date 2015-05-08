@@ -4,7 +4,6 @@ Welcome to the carte wiki!
 
 * client のモデルを他のアプリケーションから require できるように
   * buildscript を require 'carte-clinet' ではなく require('carte-client').tasks にしたい
-* {"words": [], "pagination": {current_page, total_pages, total_entries}}
 * heroku の buildpack を使って public 配下をコミットしないようにできないか？
 * menu と pagination が離れているのがつらい
 * collapse 再チャレンジ
@@ -16,6 +15,8 @@ Welcome to the carte wiki!
 * タイトルにルビをつけたい
 * 下書き機能
 * サーバー API を整理してドキュメントを完成させる
+  * {"words": [], "pagination": {current_page, total_pages, total_entries}}
+  * _id を出さない
 * カードの高さを設定ファイルに切り出す (?)
 * 左右ボタンで次ページ前ページ移動
 * infinite paging / autopagerize
