@@ -1,5 +1,12 @@
 Sorry, this page is currently in Japanese only.
 
+## v0.0.21 (2015-05-08)
+
+* クライアント
+  * firefox でカード追加・更新時に event is not defined が出てしまうバグを修正
+* 両方
+  * docker 対応
+
 ## v0.0.20 (2015-05-07)
 
 * クライアント
