@@ -2,6 +2,8 @@ Welcome to the carte wiki!
 
 ## TODO (v1.0.0)
 
+* description からも検索できるようにする
+* なんか Enter で検索できなくなってる
 * total entries のスタイルをもう少し考える
 * API のカードの version にバグがあるっぽい
 * client のモデルを他のアプリケーションから require できるように
