@@ -235,6 +235,22 @@ POST /cards.json
 
 **Example**
 
+```
+PUT /api/cards/The%20Hermit.json
+{
+  "new_title": "The Hermit (IX)",
+  "tags": [
+    "tarot",
+    "arcana",
+    "people"
+  ]
+}
+```
+
+```
+201 Created
+{}
+```
 ## `GET /tags.json`
 
 **Example**
