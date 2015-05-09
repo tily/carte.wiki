@@ -57,12 +57,6 @@ Welcome to the carte wiki!
 
 ## DONE
 
-* サーバー
-  * API で card id を出力しないように
-  * Card#lefts,rights の改善
-  * carte:console タスク追加
-  * [[API]] ドキュメント整備
-  * カード更新時に tags を history に保存するように
 
 ## CHOSE NOT TO DO
 
