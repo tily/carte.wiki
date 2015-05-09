@@ -4,6 +4,7 @@ Welcome to the carte wiki!
 
 * description からも検索できるようにする
 * なんか Enter で検索できなくなってる
+  * fx バグ対応したせいっぽい
 * total entries のスタイルをもう少し考える (ローディング中のときはくるくるにする)
 * API のカードの version にバグがあるっぽい
   * API で version が返却されないバグもある
