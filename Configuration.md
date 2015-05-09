@@ -15,7 +15,7 @@ end
 
 ```
 gulp = require('gulp')
-carteTasks = require('carte/client').tasks
+carteTasks = require('carte-client').tasks
 carteTasks.install(gulp, config)
 ```
 
