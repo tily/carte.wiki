@@ -84,6 +84,12 @@ GET /cards.json?sort=name&order=asc&title=aime
 |---------|--------|------------
 | title   | String | Title to retrieve
 
+**Query Params**
+
+| Name    | Type   | Description
+|---------|--------|------------
+| context | String | Context to populate lefts and rights (title, created_at, updated_at)
+
 **Example**
 
 ## `GET /cards/:title/history.json`
