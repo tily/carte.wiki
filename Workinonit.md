@@ -6,6 +6,7 @@ Welcome to the carte wiki!
 * なんか Enter で検索できなくなってる
 * total entries のスタイルをもう少し考える (ローディング中のときはくるくるにする)
 * API のカードの version にバグがあるっぽい
+  * API で version が返却されないバグもある
 * client のモデルを他のアプリケーションから require できるように
   * buildscript を require 'carte-client' ではなく require('carte-client').tasks にしたい
 * collapse 再チャレンジ
