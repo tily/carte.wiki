@@ -6,7 +6,7 @@ Carte server provides JSON APIs and RSS Feeds.
 * [`GET /cards/:title.json`](#get-cards-titlejson)
 * [`GET /cards/:title/history.json`](#get-cards-title-historyjson)
 * [`POST /cards.json`](#post-cardsjson)
-* [`PUT /cards/:title.json`](#post-cards-titlejson)
+* [`PUT /cards/:title.json`](#put-cards-titlejson)
 * [`GET /tags.json`](#get-tagsjson)
 * [`GET /cards.xml`(RSS Feeds)](#get-cardsxml-rss-feeds)
 
@@ -102,6 +102,18 @@ GET /cards.json?sort=name&order=asc&title=aime
 
 **Example**
 
+## `POST /cards.json`
+
+**JSON Params**
+
+| Name      | Type            | Description 
+|-----------|-----------------|-------------
+| title     | String          | new title to create
+| content   | String          | content to create
+| tags      | Array of String | tags to create
+
+**Example**
+
 ```
 POST /cards.json
 {
@@ -118,16 +130,6 @@ POST /cards.json
 201 Created
 {}
 ```
-
-## `POST /cards.json`
-
-**JSON Params**
-
-| Name      | Type            | Description 
-|-----------|-----------------|-------------
-| title     | String          | new title to create
-| content   | String          | content to create
-| tags      | Array of String | tags to create
 
 ## `PUT /cards/:title.json`
 
