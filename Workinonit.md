@@ -2,6 +2,7 @@ Welcome to the carte wiki!
 
 ## TODO (v1.0.0)
 
+* total entries のスタイルをもう少し考える
 * API のカードの version にバグがあるっぽい
 * client のモデルを他のアプリケーションから require できるように
   * buildscript を require 'carte-client' ではなく require('carte-client').tasks にしたい
