@@ -84,6 +84,7 @@ Welcome to the carte wiki!
 
 ## MEMO
 
+* brew services list/start/stop 便利
 * brew update で brew 自体の更新、brew upgrade mongodb とかでパッケージの更新
 * mac、boot2docker ip
 * trello, google keep
