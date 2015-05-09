@@ -58,8 +58,7 @@ Welcome to the carte wiki!
 
 ## DONE
 
-* クライアント
-  * 全カードの数を検索結果ページに表示
+
 
 ## CHOSE NOT TO DO
 
