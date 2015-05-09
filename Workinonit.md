@@ -18,6 +18,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* カードを単体で表示するモード
 * phonegap で iPhone アプリ化
 * show でいくつかのモードを選べるようにする (atoz, lefts, rights, を atoz,latest,順に並べられるように)
   * ここに履歴表示も含めると良さそう
