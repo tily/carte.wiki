@@ -4,7 +4,7 @@ Welcome to the carte wiki!
 
 * description からも検索できるようにする
 * なんか Enter で検索できなくなってる
-* total entries のスタイルをもう少し考える
+* total entries のスタイルをもう少し考える (ローディング中のときはくるくるにする)
 * API のカードの version にバグがあるっぽい
 * client のモデルを他のアプリケーションから require できるように
   * buildscript を require 'carte-client' ではなく require('carte-client').tasks にしたい
