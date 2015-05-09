@@ -13,8 +13,6 @@ Welcome to the carte wiki!
 * phonegap で iPhone アプリ化
 * show でいくつかのモードを選べるようにする (atoz, lefts, rights, を atoz,latest,順に並べられるように)
 * 下書き機能
-* サーバー API を整理してドキュメントを完成させる
-  * _id を出さない
 * カードの高さを設定ファイルに切り出す (?)
   * UI で設定できるようにして cookie に切り出してもいいかも
 * 左右ボタンで次ページ前ページ移動
