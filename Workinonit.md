@@ -11,7 +11,6 @@ Welcome to the carte wiki!
 * random とかのフィードの URL が出ない
 * phonegap で iPhone アプリ化
 * show でいくつかのモードを選べるようにする (atoz, lefts, rights, を atoz,latest,順に並べられるように)
-* タイトルにルビをつけたい
 * 下書き機能
 * サーバー API を整理してドキュメントを完成させる
   * {"words": [], "pagination": {current_page, total_pages, total_entries}}
@@ -75,6 +74,7 @@ Welcome to the carte wiki!
 * 画像をアップロードできるようにする、s3 つかってオブジェクトのパスをカードのレコードに保存
   * 普通に tumblr とか gyazo の画像 URL を貼るでいいんじゃないか…
 * ページネートのところのページ数のところの幅を設定ファイルに切り出す
+* タイトルにルビをつけたい
 
 ## MEMO
 
