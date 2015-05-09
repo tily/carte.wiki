@@ -4,7 +4,7 @@ Welcome to the carte wiki!
 
 * client のモデルを他のアプリケーションから require できるように
   * buildscript を require 'carte-clinet' ではなく require('carte-client').tasks にしたい
-* heroku の buildpack を使って public 配下をコミットしないようにできないか？
+* heroku deploy button を buildpack を使ったバージョンに書き換える
 * menu と pagination が離れているのがつらい
 * collapse 再チャレンジ
 * スタイルをスタイルシートに切り出す
