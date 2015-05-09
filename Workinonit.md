@@ -10,7 +10,6 @@ Welcome to the carte wiki!
   * buildscript を require 'carte-client' ではなく require('carte-client').tasks にしたい
 * collapse 再チャレンジ
 * スタイルをスタイルシートに切り出す
-* random とかのフィードの URL が出ない
 * カードの高さを設定ファイルに切り出す (?)
   * UI で設定できるようにして cookie に切り出してもいいかも
 * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
