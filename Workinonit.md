@@ -17,7 +17,7 @@ Welcome to the carte wiki!
   * UI で設定できるようにして cookie に切り出してもいいかも
 * 左右ボタンで次ページ前ページ移動
 * infinite paging / autopagerize
-* 再び app.js キャッシュ & gzip 圧縮
+* gzip 圧縮
 * 背景色、文字色カスタマイズ (ヘッダ部分、カード内、カード外)
 * クライアント
   * component に必要な props を定義する
