@@ -63,6 +63,7 @@ Welcome to the carte wiki!
 * サーバー
   * API で card id を出力しないように
   * Card#lefts,rights の改善
+  * carte:console タスク追加
   * [[API]] ドキュメント整備
 
 ## CHOSE NOT TO DO
