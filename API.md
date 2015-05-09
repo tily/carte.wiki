@@ -26,52 +26,45 @@ Carte server provides JSON APIs and RSS Feeds.
 **Example**
 
 ```
-GET /cards.json?sort=name&order=asc&title=aime
+GET /api/cards.json?sort=title&order=asc&tags=people&title=%5EThe%20(C%7CE)
 ```
 
 ```
+200 OK
 {
   "cards": [
     {
-      "id": 28351,
-      "title": "vraiment\r",
-      "content": "本当に\r",
-      "version": 1,
+      "content": "The Chariot (VII) is the seventh trump or Major Arcana card in most traditional Tarot decks. It is used in game playing as well as in divination.",
       "tags": [
-
-      ]
+        "tarot",
+        "arcana",
+        "people"
+      ],
+      "title": "The Chariot (VII)"
     },
     {
-      "id": 1113,
-      "title": "aimer",
-      "content": "[love, like]愛する,好む,...したい【用例】Les Anglais aiment les chiens. / J'aimerais vous revoir bientôt.",
-      "version": 1,
+      "content": "The Emperor (IV) is the fourth trump or Major Arcana card in traditional Tarot decks. It is used in game playing as well as in divination.",
       "tags": [
-
-      ]
+        "tarot",
+        "arcana",
+        "people"
+      ],
+      "title": "The Emperor (IV)"
     },
     {
-      "id": 1114,
-      "title": "aimer bien",
-      "content": "いい人だと思う【用例】Je l'aime bien. Je l'aime beaucoup même. — Ah bon !  Alors tu l'aimes tout court ? — Mais non ! c'est juste un copain.",
-      "version": 1,
+      "content": "The Empress (III) is the third trump or Major Arcana card in traditional Tarot decks. It is used in Tarot card games as well as divination.",
       "tags": [
-
-      ]
-    },
-    {
-      "id": 10631,
-      "title": "essaimer",
-      "content": "支店を出す",
-      "version": 1,
-      "tags": [
-
-      ]
+        "tarot",
+        "arcana",
+        "people"
+      ],
+      "title": "The Empress (III)"
     }
   ],
-  "page": {
-    "current": 1,
-    "total": 1
+  "pagination": {
+    "current_page": 1,
+    "total_pages": 1,
+    "total_entries": 3
   }
 }
 ```
