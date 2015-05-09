@@ -2,6 +2,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* 更新時にタグ情報も history に保存するようにしたほうがよい
 * API のカードの version にバグがあるっぽい
 * client のモデルを他のアプリケーションから require できるように
   * buildscript を require 'carte-clinet' ではなく require('carte-client').tasks にしたい
