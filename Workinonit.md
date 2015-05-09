@@ -5,7 +5,7 @@ Welcome to the carte wiki!
 * 更新時にタグ情報も history に保存するようにしたほうがよい
 * API のカードの version にバグがあるっぽい
 * client のモデルを他のアプリケーションから require できるように
-  * buildscript を require 'carte-clinet' ではなく require('carte-client').tasks にしたい
+  * buildscript を require 'carte-client' ではなく require('carte-client').tasks にしたい
 * collapse 再チャレンジ
 * スタイルをスタイルシートに切り出す
 * random とかのフィードの URL が出ない
