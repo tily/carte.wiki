@@ -1,1 +1,1 @@
-Default configuration is located at [lib/carte/shared/default.json](https://github.com/tily/carte/blob/master/lib/carte/shared/default.json).
+Default configuration file is located at [lib/carte/shared/default.json](https://github.com/tily/carte/blob/master/lib/carte/shared/default.json).
