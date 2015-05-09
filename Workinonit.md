@@ -12,6 +12,7 @@ Welcome to the carte wiki!
 * random とかのフィードの URL が出ない
 * phonegap で iPhone アプリ化
 * show でいくつかのモードを選べるようにする (atoz, lefts, rights, を atoz,latest,順に並べられるように)
+  * ここに履歴表示も含めると良さそう
 * 下書き機能
 * カードの高さを設定ファイルに切り出す (?)
   * UI で設定できるようにして cookie に切り出してもいいかも
