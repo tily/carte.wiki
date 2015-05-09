@@ -85,6 +85,99 @@ GET /api/cards.json?sort=title&order=asc&tags=people&title=%5EThe%20(C%7CE)
 
 **Example**
 
+```
+GET /api/cards/The%20Hierophant%20(V).json?context=title
+
+```
+
+```
+200 OK
+{
+  "card": {
+    "content": "The Hierophant (V), in some decks named The Pope, is the fifth trump or Major Arcana card in most traditional Tarot decks. It is used in game playing as well as in divination.",
+    "tags": [
+      "tarot",
+      "arcana",
+      "people"
+    ],
+    "title": "The Hierophant (V)",
+    "version": 2,
+    "lefts": [
+      {
+        "content": "The Fool or The Jester is one of the 78 cards in a Tarot deck; one of the 22 Trump cards that make up the Major Arcana. The Fool is unnumbered; sometimes represented as 0 (the first) or XXI (the second to last) or XXII (the last) Major Arcana in decks. It is used in divination as well as in game playing.",
+        "tags": [
+          "tarot",
+          "arcana",
+          "people"
+        ],
+        "title": "The Fool ()"
+      },
+      {
+        "content": "The Magician, The Magus, or The Juggler (I) is the first trump or Major Arcana card in most traditional Tarot decks. It is used in game playing as well as in divination. In divination it is considered by some to succeed The Fool card, often numbered 0.",
+        "tags": [
+          "tarot",
+          "arcana",
+          "people"
+        ],
+        "title": "The Magician (I)"
+      },
+      {
+        "content": "The High Priestess (II) is the second trump or Major Arcana card in most traditional Tarot decks. This card is used in game playing as well as in divination. In the first Tarot pack with inscriptions, the 18th-century woodcut Marseilles Tarot, this figure is crowned with the Papal tiara and labelled La Papesse, the Popess, a possible reference to the legend of Pope Joan.",
+        "tags": [
+          "tarot",
+          "arcana",
+          "people"
+        ],
+        "title": "The High Priestess (II)"
+      },
+      {
+        "content": "The Empress (III) is the third trump or Major Arcana card in traditional Tarot decks. It is used in Tarot card games as well as divination.",
+        "tags": [
+          "tarot",
+          "arcana",
+          "people"
+        ],
+        "title": "The Empress (III)"
+      }
+    ],
+    "rights": [
+      {
+        "content": "The Star (XVII) is the seventeenth trump or Major Arcana card in most traditional Tarot decks. It is used in game playing as well as in divination.",
+        "tags": [
+          "tarot",
+          "arcana"
+        ],
+        "title": "The Star"
+      },
+      {
+        "content": "The Moon (XVIII) is the eighteenth trump or Major Arcana card in most traditional Tarot decks. It is used in game playing as well as in divination.",
+        "tags": [
+          "tarot",
+          "arcana"
+        ],
+        "title": "The Moon"
+      },
+      {
+        "content": "The Sun (XIX) is a trump card in the tarot deck. Tarot trumps are often called Major Arcana by tarot card readers.",
+        "tags": [
+          "tarot",
+          "arcana"
+        ],
+        "title": "The Sun"
+      },
+      {
+        "content": "Judgement (XX), or in some decks spelled Judgment, is a Tarot card, part of the Major Arcana suit usually comprising 22 cards.",
+        "tags": [
+          "tarot",
+          "arcana"
+        ],
+        "title": "Judgement"
+      }
+    ]
+  }
+}
+```
+
 ## `GET /cards/:title/history.json`
 
 **Path Params**
