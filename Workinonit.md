@@ -60,6 +60,8 @@ Welcome to the carte wiki!
 
 ## DONE
 
+* API で card id を出力しないように
+
 
 ## CHOSE NOT TO DO
 
