@@ -52,3 +52,10 @@ carteTasks.install(gulp, config)
 ```
 
 ## Customizing server-side model validation
+
+```
+CARTE_TITLE_MAX_LENGTH=70
+CARTE_DESCRIPTION_MAX_LENGTH=560
+CARTE_TAGS_MAX_SIZE=3
+CARTE_TAG_MAX_LENGTH=10
+```
