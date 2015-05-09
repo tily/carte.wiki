@@ -10,7 +10,6 @@ Welcome to the carte wiki!
 * random とかのフィードの URL が出ない
 * カードの高さを設定ファイルに切り出す (?)
   * UI で設定できるようにして cookie に切り出してもいいかも
-* 全カードの数をどこかに表示したい
 * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
 * 連続作成
 
@@ -59,6 +58,8 @@ Welcome to the carte wiki!
 
 ## DONE
 
+* クライアント
+  * 全カードの数を検索結果ページに表示
 
 ## CHOSE NOT TO DO
 
