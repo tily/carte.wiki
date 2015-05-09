@@ -12,7 +12,6 @@ Welcome to the carte wiki!
 * phonegap で iPhone アプリ化
 * show でいくつかのモードを選べるようにする (atoz, lefts, rights, を atoz,latest,順に並べられるように)
   * ここに履歴表示も含めると良さそう
-* 下書き機能
 * カードの高さを設定ファイルに切り出す (?)
   * UI で設定できるようにして cookie に切り出してもいいかも
 * 左右ボタンで次ページ前ページ移動
@@ -50,6 +49,7 @@ Welcome to the carte wiki!
       * まずは content を隠して title をあてさせる、かな
   * カードゲームモード
     * タブレット/iPad で使えるようにすると楽しそう
+  * 下書き機能
 * たいへんそう
   * markdown プレビュー
   * oembed 対応
