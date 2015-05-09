@@ -19,3 +19,4 @@ carteTasks = require('carte/client').tasks
 carteTasks.install(gulp, config)
 ```
 
+## Configuration items
