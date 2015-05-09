@@ -15,7 +15,6 @@ Welcome to the carte wiki!
   * UI で設定できるようにして cookie に切り出してもいいかも
 * 左右ボタンで次ページ前ページ移動
 * infinite paging / autopagerize
-* gzip 圧縮
 * 背景色、文字色カスタマイズ (ヘッダ部分、カード内、カード外)
 * クライアント
   * component に必要な props を定義する
@@ -60,6 +59,8 @@ Welcome to the carte wiki!
 
 ## CHOSE NOT TO DO
 
+* gzip 圧縮
+  * thin + heroku でやるのは面倒そうなのでとりあえずいいや
 * menu と pagination が離れているのがつらい
 * iPhone のカード追加ボタンが変な位置にある -> とりあえずいいや
 * モデルの fetch を react の中ではなく router の中でやる
