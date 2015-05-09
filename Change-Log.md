@@ -1,5 +1,10 @@
 Sorry, this page is currently in Japanese only.
 
+## v0.0.23 (2015-05-09)
+
+* クライアント
+  * 全カードの数を検索結果ページに表示
+
 ## v0.0.22 (2015-05-09)
 
 * サーバー
