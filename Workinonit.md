@@ -2,6 +2,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* API のカードの version にバグがあるっぽい
 * client のモデルを他のアプリケーションから require できるように
   * buildscript を require 'carte-clinet' ではなく require('carte-client').tasks にしたい
 * heroku deploy button を buildpack を使ったバージョンに書き換える
