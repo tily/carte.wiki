@@ -1,6 +1,6 @@
 Welcome to the carte wiki!
 
-## TODO
+## TODO (v1.0.0)
 
 * API のカードの version にバグがあるっぽい
 * client のモデルを他のアプリケーションから require できるように
@@ -8,11 +8,17 @@ Welcome to the carte wiki!
 * collapse 再チャレンジ
 * スタイルをスタイルシートに切り出す
 * random とかのフィードの URL が出ない
+* カードの高さを設定ファイルに切り出す (?)
+  * UI で設定できるようにして cookie に切り出してもいいかも
+* 全カードの数をどこかに表示したい
+* force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
+* 連続作成
+
+## TODO
+
 * phonegap で iPhone アプリ化
 * show でいくつかのモードを選べるようにする (atoz, lefts, rights, を atoz,latest,順に並べられるように)
   * ここに履歴表示も含めると良さそう
-* カードの高さを設定ファイルに切り出す (?)
-  * UI で設定できるようにして cookie に切り出してもいいかも
 * 左右ボタンで次ページ前ページ移動
 * infinite paging / autopagerize
 * 背景色、文字色カスタマイズ (ヘッダ部分、カード内、カード外)
@@ -20,9 +26,6 @@ Welcome to the carte wiki!
   * component に必要な props を定義する
   * ログ出力まともに
 * ちょっとした改善
-  * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
-  * 全カードの数をどこかに表示したい
-  * 連続作成
   * タグが多すぎ、長すぎだと表示が乱れる
   * タイトルが長い場合に、タグの表示が下に寄ってしまうことあり
   * タグのスタイルもう少し分かりやすく
