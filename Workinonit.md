@@ -60,8 +60,10 @@ Welcome to the carte wiki!
 
 ## DONE
 
-* API で card id を出力しないように
-
+* サーバー
+  * API で card id を出力しないように
+  * Card#lefts,rights の改善
+  * [[API]] ドキュメント整備
 
 ## CHOSE NOT TO DO
 
