@@ -251,26 +251,29 @@ PUT /api/cards/The%20Hermit.json
 201 Created
 {}
 ```
+
 ## `GET /tags.json`
 
 **Example**
 
 ```
 GET /tags.json
+```
 
+```
 {
   "tags": [
     {
-      "count": 5,
-      "name": "book"
+      "name": "arcana",
+      "count": 22
     },
     {
-      "count": 12,
-      "name": "earth"
+      "name": "people",
+      "count": 10
     },
     {
-      "count": 1,
-      "name": "fashion"
+      "name": "tarot",
+      "count": 22
     }
   ]
 }
