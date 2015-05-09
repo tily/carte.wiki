@@ -5,7 +5,6 @@ Welcome to the carte wiki!
 * client のモデルを他のアプリケーションから require できるように
   * buildscript を require 'carte-clinet' ではなく require('carte-client').tasks にしたい
 * heroku deploy button を buildpack を使ったバージョンに書き換える
-* menu と pagination が離れているのがつらい
 * collapse 再チャレンジ
 * スタイルをスタイルシートに切り出す
 * random とかのフィードの URL が出ない
@@ -63,6 +62,7 @@ Welcome to the carte wiki!
 
 ## CHOSE NOT TO DO
 
+* menu と pagination が離れているのがつらい
 * iPhone のカード追加ボタンが変な位置にある -> とりあえずいいや
 * モデルの fetch を react の中ではなく router の中でやる
 * BASIC 認証対応 -> 利用者側で対応すればよい
