@@ -102,6 +102,23 @@ GET /cards.json?sort=name&order=asc&title=aime
 
 **Example**
 
+```
+POST /cards.json
+{
+  "title": "The Magician",
+  "content": "The Magician, The Magus, or The Juggler (I) is the first trump or Major Arcana card in most traditional Tarot decks. It is used in game playing as well as in divination. In divination it is considered by some to succeed The Fool card, often numbered 0.",
+  "tags": [
+    "tarot",
+    "arcana"
+  ]
+}
+```
+
+```
+201 Created
+{}
+```
+
 ## `POST /cards.json`
 
 **JSON Params**
