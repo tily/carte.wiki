@@ -1,1 +1,1 @@
-[carte/default.json at master · tily/carte](https://github.com/tily/carte/blob/master/lib/carte/shared/default.json)
+Default configuration is located at [lib/carte/shared/default.json](https://github.com/tily/carte/blob/master/lib/carte/shared/default.json)
