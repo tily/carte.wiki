@@ -1,4 +1,4 @@
-Carte server provides JSON APIs and RSS Feeds.
+Carte server provides JSON APIs and RSS Feeds. For understanding, see also API tests (https://github.com/tily/carte/blob/master/spec/server_spec.rb).
 
 ### Table of Contents
 
