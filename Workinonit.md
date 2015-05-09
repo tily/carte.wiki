@@ -84,6 +84,7 @@ Welcome to the carte wiki!
 
 ## MEMO
 
+* brew update で brew 自体の更新、brew upgrade mongodb とかでパッケージの更新
 * mac、boot2docker ip
 * trello, google keep
   * trello や google keep があるから、自分は天国を作るための UI を開発することに集中していい
