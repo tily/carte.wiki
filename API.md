@@ -188,6 +188,25 @@ GET /api/cards/The%20Hierophant%20(V).json?context=title
 
 **Example**
 
+```
+GET /api/cards/The%20Hierophant%20(V)/history.json
+```
+
+```
+{
+  "history": [
+    {
+      "content": "The Hierophant (V), in some decks named The Pope, is the fifth trump or Major Arcana card in most traditional Tarot decks. It is used in game playing as well as in divination.",
+      "tags": [
+        "tarot",
+        "arcana"
+      ],
+      "title": "The Hierophant",
+      "version": 2
+    }
+  ]
+}
+```
 ## `POST /cards.json`
 
 **JSON Params**
