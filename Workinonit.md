@@ -2,7 +2,6 @@ Welcome to the carte wiki!
 
 ## TODO (v1.0.0)
 
-* 全カード数のスタイル、やっぱりもうちょっとだけ修正
 * client のモデルを他のアプリケーションから require できるように
   * buildscript を require 'carte-client' ではなく require('carte-client').tasks にしたい
 * collapse 再チャレンジ
@@ -56,8 +55,9 @@ Welcome to the carte wiki!
 
 ## DONE
 
-* production のコードではログ出力がされないようにし、ログ出力自体もややまともに
-
+* クライアント
+  * production のコードではログ出力がされないようにし、ログ出力自体もややまともに
+  * 全カード数のスタイルを微修正
 
 ## CHOSE NOT TO DO
 
