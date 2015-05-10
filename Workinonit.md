@@ -9,7 +9,6 @@ Welcome to the carte wiki!
 * collapse 再チャレンジ
 * スタイルをスタイルシートに切り出す
 * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
-* 連続作成
 
 ## TODO
 
@@ -56,6 +55,8 @@ Welcome to the carte wiki!
 
 ## DONE
 
+* クライアント
+  * カード新規作成時の連続作成のサポート
 
 ## CHOSE NOT TO DO
 
