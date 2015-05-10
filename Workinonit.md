@@ -11,8 +11,6 @@ Welcome to the carte wiki!
   * buildscript を require 'carte-client' ではなく require('carte-client').tasks にしたい
 * collapse 再チャレンジ
 * スタイルをスタイルシートに切り出す
-* カードの高さを設定ファイルに切り出す (?)
-  * UI で設定できるようにして cookie に切り出してもいいかも
 * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
 * 連続作成
 
@@ -67,6 +65,8 @@ Welcome to the carte wiki!
 
 ## CHOSE NOT TO DO
 
+* カードの高さを設定ファイルに切り出す (?)
+  * UI で設定できるようにして cookie に切り出してもいいかも
 * gzip 圧縮
   * thin + heroku でやるのは面倒そうなのでとりあえずいいや
 * menu と pagination が離れているのがつらい
