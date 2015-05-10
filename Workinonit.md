@@ -2,7 +2,7 @@ Welcome to the carte wiki!
 
 ## TODO (v1.0.0)
 
-
+* ログ出力まともに
 * client のモデルを他のアプリケーションから require できるように
   * buildscript を require 'carte-client' ではなく require('carte-client').tasks にしたい
 * collapse 再チャレンジ
@@ -21,7 +21,6 @@ Welcome to the carte wiki!
 * 背景色、文字色カスタマイズ (ヘッダ部分、カード内、カード外)
 * クライアント
   * component に必要な props を定義する
-  * ログ出力まともに
 * ちょっとした改善
   * タグが多すぎ、長すぎだと表示が乱れる
   * タイトルが長い場合に、タグの表示が下に寄ってしまうことあり
