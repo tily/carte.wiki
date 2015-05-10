@@ -62,6 +62,7 @@ Welcome to the carte wiki!
 
 * クライアント
   * 全カード数のスタイル修正 (ローディングアイコン追加)
+  * firefox 以外でうまく検索できなくなっていたバグを修正
 
 ## CHOSE NOT TO DO
 
