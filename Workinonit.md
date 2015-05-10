@@ -55,10 +55,6 @@ Welcome to the carte wiki!
 
 ## DONE
 
-* クライアント
-  * production のコードではログ出力がされないようにし、ログ出力自体もややまともに
-  * 全カード数のスタイルを微修正
-
 ## CHOSE NOT TO DO
 
 * カードの高さを設定ファイルに切り出す (?)
