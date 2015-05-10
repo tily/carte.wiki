@@ -1,3 +1,5 @@
+* [github の master に push したら travis を使って heroku にデプロイする術, Agile Samurai BaseCamp でインセプションデッキの使い方を話してきた - HsbtDiary(2013-12-08)](http://www.hsbt.org/diary/20131208.html)
+  * buildpack 指定
 * [Setting up Headless Travis CI build with Cucumber+Capybara+Poltergeist - SHASHIKANT JAGTAP](http://shashikantjagtap.net/setting-travis-ci-build-cucumbercapybarapoltergeist-project/)
 * [Travis CI: GUI & Headless browser testing](http://docs.travis-ci.com/user/gui-and-headless-browsers/)
 * [最近GitHubのREADMEに貼ってある、バッジみたいなのいろいろ - tobioka.net - You Ain't Gonna Need It](http://tobioka.net/791)
