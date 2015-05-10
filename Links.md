@@ -1,3 +1,5 @@
+* [mishoo/UglifyJS2](https://github.com/mishoo/UglifyJS2#compressor-options)
+  * drop console オプションいい
 * [The Travis CI Blog: Introducing Continuous Deployment to Heroku](http://blog.travis-ci.com/2013-07-09-introducing-continuous-deployment-to-heroku/)
   * deploy の run オプション
 * [Build a Sinatra API Using TDD, Heroku, and Continuous Integration with Travis](http://www.sitepoint.com/build-sinatra-api-using-tdd-heroku-continuous-integration-travis/)
