@@ -1,5 +1,10 @@
 Sorry, this page is currently in Japanese only.
 
+## v0.0.25 (2015-05-10)
+
+* クライアント
+  * カード新規作成時の連続作成のサポート
+
 ## v0.0.24 (2015-05-10)
 
 * サーバー
