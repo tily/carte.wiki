@@ -15,8 +15,6 @@ Welcome to the carte wiki!
 
 * カードを単体で表示するモード
 * phonegap で iPhone アプリ化
-* show でいくつかのモードを選べるようにする (atoz, lefts, rights, を atoz,latest,順に並べられるように)
-  * ここに履歴表示も含めると良さそう
 * 左右ボタンで次ページ前ページ移動
 * infinite paging / autopagerize
 * 背景色、文字色カスタマイズ (ヘッダ部分、カード内、カード外)
@@ -37,6 +35,8 @@ Welcome to the carte wiki!
     * スライドショーモードにして自動再生もできるようにする？
     * 前面に出る
   * 編集履歴表示
+  * show でいくつかのモードを選べるようにする (atoz, lefts, rights, を atoz,latest,順に並べられるように)
+    * ここに履歴表示も含めると良さそう
   * タグ一覧
   * タグリネーム
   * エクスポート
