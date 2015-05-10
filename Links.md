@@ -1,3 +1,5 @@
+* [Build a Sinatra API Using TDD, Heroku, and Continuous Integration with Travis](http://www.sitepoint.com/build-sinatra-api-using-tdd-heroku-continuous-integration-travis/)
+  * travis show
 * [github の master に push したら travis を使って heroku にデプロイする術, Agile Samurai BaseCamp でインセプションデッキの使い方を話してきた - HsbtDiary(2013-12-08)](http://www.hsbt.org/diary/20131208.html)
   * buildpack 指定
 * [Setting up Headless Travis CI build with Cucumber+Capybara+Poltergeist - SHASHIKANT JAGTAP](http://shashikantjagtap.net/setting-travis-ci-build-cucumbercapybarapoltergeist-project/)
