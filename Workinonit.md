@@ -4,8 +4,6 @@ Welcome to the carte wiki!
 
 * 全カード数のスタイル、やっぱりもうちょっとだけ修正
 * carte-francais がやっぱり何かおかしい
-* ログ出力まともに
-  * [mishoo/UglifyJS2](https://github.com/mishoo/UglifyJS2#compressor-options)
 * client のモデルを他のアプリケーションから require できるように
   * buildscript を require 'carte-client' ではなく require('carte-client').tasks にしたい
 * collapse 再チャレンジ
@@ -57,6 +55,7 @@ Welcome to the carte wiki!
 
 ## DONE
 
+* production のコードではログ出力がされないようにし、ログ出力自体もややまともに
 
 
 ## CHOSE NOT TO DO
