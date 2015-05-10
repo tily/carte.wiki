@@ -1,3 +1,4 @@
+* [最近GitHubのREADMEに貼ってある、バッジみたいなのいろいろ - tobioka.net - You Ain't Gonna Need It](http://tobioka.net/791)
 * [Jest | Painless JavaScript Unit Testing](https://facebook.github.io/jest/docs/tutorial-react.html)
   * checkbox の扱い方の例
 * [Component API | React](https://facebook.github.io/react/docs/component-api.html)
