@@ -2,6 +2,7 @@ Welcome to the carte wiki!
 
 ## TODO (v1.0.0)
 
+* 全カード数のスタイル、やっぱりもうちょっとだけ修正
 * carte-francais がやっぱり何かおかしい
 * ログ出力まともに
 * client のモデルを他のアプリケーションから require できるように
