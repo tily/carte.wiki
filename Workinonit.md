@@ -2,7 +2,6 @@ Welcome to the carte wiki!
 
 ## TODO (v1.0.0)
 
-* description からも検索できるようにする
 * API のカードの version にバグがあるっぽい
   * API で version が返却されないバグもある
 * client のモデルを他のアプリケーションから require できるように
@@ -61,6 +60,8 @@ Welcome to the carte wiki!
 * クライアント
   * 全カード数のスタイル修正 (ローディングアイコン追加)
   * firefox 以外でうまく検索できなくなっていたバグを修正
+* 両方
+  * カード内容からも検索できるように
 
 ## CHOSE NOT TO DO
 
