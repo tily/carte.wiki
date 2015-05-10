@@ -55,8 +55,7 @@ Welcome to the carte wiki!
 
 ## DONE
 
-* クライアント
-  * カード新規作成時の連続作成のサポート
+
 
 ## CHOSE NOT TO DO
 
