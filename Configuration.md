@@ -6,6 +6,8 @@ You can customize your configuration with `config.json` file.
 **Server Side (config.ru)**
 
 ```
+$config = JSON.parse(File.read('config.json'))
+
 class Carte::Server
   configure do
     set :carte, $config
