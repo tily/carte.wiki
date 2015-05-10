@@ -3,12 +3,13 @@ Welcome to the carte wiki!
 ## TODO (v1.0.0)
 
 * 全カード数のスタイル、やっぱりもうちょっとだけ修正
-* carte-francais がやっぱり何かおかしい
 * client のモデルを他のアプリケーションから require できるように
   * buildscript を require 'carte-client' ではなく require('carte-client').tasks にしたい
 * collapse 再チャレンジ
 * スタイルをスタイルシートに切り出す
-* force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
+* バグ
+  * carte-francais がやっぱり何かおかしい
+  * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
 
 ## TODO
 
