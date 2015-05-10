@@ -5,7 +5,6 @@ Welcome to the carte wiki!
 * description からも検索できるようにする
 * なんか Enter で検索できなくなってる
   * fx バグ対応したせいっぽい
-* total entries のスタイルをもう少し考える (ローディング中のときはくるくるにする)
 * API のカードの version にバグがあるっぽい
   * API で version が返却されないバグもある
 * client のモデルを他のアプリケーションから require できるように
@@ -63,7 +62,8 @@ Welcome to the carte wiki!
 
 ## DONE
 
-
+* クライアント
+  * 全カード数のスタイル修正 (ローディングアイコン追加)
 
 ## CHOSE NOT TO DO
 
