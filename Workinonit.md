@@ -2,6 +2,7 @@ Welcome to the carte wiki!
 
 ## TODO (v1.0.0)
 
+* carte-francais がやっぱり何かおかしい
 * ログ出力まともに
 * client のモデルを他のアプリケーションから require できるように
   * buildscript を require 'carte-client' ではなく require('carte-client').tasks にしたい
