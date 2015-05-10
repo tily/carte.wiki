@@ -1,5 +1,18 @@
 Sorry, this page is currently in Japanese only.
 
+## v0.0.24 (2015-05-10)
+
+* サーバー
+  * PUT /cards/:title.json 時にバージョンが 1 つ分多く保存されてしまうバグの修正
+    * 補正用コマンド
+      * `History.all.each {|h| h.version -= 1; h.save! }`
+      * `History.all.each {|h| puts h.version }`
+  * GET /cards.json で version が返却されないバグの修正
+* クライアント
+  * 全カード数のスタイル修正 (ローディングアイコン追加)
+  * firefox 以外でうまく検索できなくなっていたバグを修正
+* 両方
+  * カード内容からも検索できるように
 ## v0.0.23 (2015-05-09)
 
 * クライアント
