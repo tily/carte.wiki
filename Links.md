@@ -1,3 +1,7 @@
+* [Jest | Painless JavaScript Unit Testing](https://facebook.github.io/jest/docs/tutorial-react.html)
+  * checkbox の扱い方の例
+* [Component API | React](https://facebook.github.io/react/docs/component-api.html)
+  * setState にはコールバックがあり、setState 後の処理はコールバックに書かないとダメ
 * [MongoDB Java driver : no such cmd: aggregate - Stack Overflow](http://stackoverflow.com/questions/13695851/mongodb-java-driver-no-such-cmd-aggregate)
   * バージョン確認方法
 * [Pry - an IRB alternative and runtime developer console](http://pryrepl.org/)
