@@ -3,8 +3,6 @@ Welcome to the carte wiki!
 ## TODO (v1.0.0)
 
 * description からも検索できるようにする
-* なんか Enter で検索できなくなってる
-  * fx バグ対応したせいっぽい
 * API のカードの version にバグがあるっぽい
   * API で version が返却されないバグもある
 * client のモデルを他のアプリケーションから require できるように
