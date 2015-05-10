@@ -55,14 +55,6 @@ Welcome to the carte wiki!
 
 ## DONE
 
-* サーバー
-  * PUT /cards/:title.json 時にバージョンが 1 つ分多く保存されてしまうバグの修正
-  * GET /cards.json で version が返却されないバグの修正
-* クライアント
-  * 全カード数のスタイル修正 (ローディングアイコン追加)
-  * firefox 以外でうまく検索できなくなっていたバグを修正
-* 両方
-  * カード内容からも検索できるように
 
 ## CHOSE NOT TO DO
 
