@@ -1,3 +1,4 @@
+* [Setting up Headless Travis CI build with Cucumber+Capybara+Poltergeist - SHASHIKANT JAGTAP](http://shashikantjagtap.net/setting-travis-ci-build-cucumbercapybarapoltergeist-project/)
 * [Travis CI: GUI & Headless browser testing](http://docs.travis-ci.com/user/gui-and-headless-browsers/)
 * [最近GitHubのREADMEに貼ってある、バッジみたいなのいろいろ - tobioka.net - You Ain't Gonna Need It](http://tobioka.net/791)
 * [Jest | Painless JavaScript Unit Testing](https://facebook.github.io/jest/docs/tutorial-react.html)
