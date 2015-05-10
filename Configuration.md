@@ -3,15 +3,17 @@
 Default configuration file is located at [lib/carte/shared/default.json](https://github.com/tily/carte/blob/master/lib/carte/shared/default.json).
 You can customize your configuration with `config.json` file.
 
-**Server Side:**
+**Server Side (config.ru)**
 
 ```
-require 'carte/server'
 class Carte::Server
+  configure do
+    set :carte, $config
+  end
 end
 ```
 
-**Client Side:**
+**Client Side (gulpfile.coffee)**
 
 ```
 gulp = require('gulp')
