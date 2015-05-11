@@ -1,3 +1,4 @@
+* [CircleCIでDockerコンテナに対してansibleを実行しserverspecでテストをする - さよならインターネット](http://blog.kenjiskywalker.org/blog/2014/11/13/circleci-docker-ansible-serverspec/)
 * [mishoo/UglifyJS2](https://github.com/mishoo/UglifyJS2#compressor-options)
   * drop console オプションいい
 * [The Travis CI Blog: Introducing Continuous Deployment to Heroku](http://blog.travis-ci.com/2013-07-09-introducing-continuous-deployment-to-heroku/)
