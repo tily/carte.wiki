@@ -8,6 +8,7 @@ Welcome to the carte wiki!
 * バグ
   * carte-francais がやっぱり何かおかしい
   * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
+  * don't close dialog を作った影響で edit がうまく動かなくなっている…
 
 ## TODO
 
