@@ -4,10 +4,8 @@ Welcome to the carte wiki!
 
 * client のモデルを他のアプリケーションから require できるように
   * buildscript を require 'carte-client' ではなく require('carte-client').tasks にしたい
-* collapse 再チャレンジ
 * スタイルをスタイルシートに切り出す
 * バグ
-  * firefox でローディングアイコンがクルクル回らない
   * carte-francais がやっぱり何かおかしい
   * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
 
@@ -55,8 +53,12 @@ Welcome to the carte wiki!
 
 ## DONE
 
+* クライアント
+  * firefox でローディングアイコンがクルクル回らない
+
 ## CHOSE NOT TO DO
 
+* collapse 再チャレンジ
 * カードの高さを設定ファイルに切り出す (?)
   * UI で設定できるようにして cookie に切り出してもいいかも
 * gzip 圧縮
