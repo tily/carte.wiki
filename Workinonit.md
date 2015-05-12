@@ -6,9 +6,6 @@ Welcome to the carte wiki!
 * バグ
   * carte-francais がやっぱり何かおかしい
   * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
-  * don't close dialog を作った影響で edit がうまく動かなくなっている…
-    * 一度 don't close dialog したあと edit するとその設定がのこっちゃってるっぽい
-    * You created a card successfully. Let's create next one. が出ない
 
 ## スライドショー
 
@@ -80,7 +77,7 @@ Welcome to the carte wiki!
 
 ## DONE
 
-
+* don't close dialog を作った影響で edit がうまく動かなくなっていたバグを修正
 
 ## CHOSE NOT TO DO
 
