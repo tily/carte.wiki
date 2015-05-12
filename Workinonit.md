@@ -79,10 +79,7 @@ Welcome to the carte wiki!
 
 ## DONE
 
-* クライアント
-  * firefox でローディングアイコンがクルクル回らない
-  * client のモデルを他のアプリケーションから require できるようにし、tasks は tasks.coffee に定義するように
-  * スタイルのスタイルシート切り出し
+
 
 ## CHOSE NOT TO DO
 
