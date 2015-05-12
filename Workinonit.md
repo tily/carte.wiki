@@ -4,7 +4,6 @@ Welcome to the carte wiki!
 
 
 * バグ
-  * carte-francais がやっぱり何かおかしい
   * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
 
 ## スライドショー
@@ -25,6 +24,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* carte-francais がやっぱり何かおかしい
 * models 切りだし失敗
 * push 通知したい chrome, safari, firefox
 * nbsp やめたい
