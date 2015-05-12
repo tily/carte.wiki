@@ -1,4 +1,6 @@
-Sorry, this page is currently in Japanese only.
+## v1.0.0 (2015-05-11)
+
+* fix bug on "don't close dialog", introduced at v0.0.25
 
 ## v0.0.28 (2015-05-11)
 
