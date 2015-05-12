@@ -1,11 +1,5 @@
 Welcome to the carte wiki!
 
-## TODO (v1.0.0)
-
-
-* バグ
-  * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
-
 ## スライドショー
 
 * glyphicon film か video または font-awesome
@@ -24,6 +18,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
 * carte-francais がやっぱり何かおかしい
 * models 切りだし失敗
 * push 通知したい chrome, safari, firefox
