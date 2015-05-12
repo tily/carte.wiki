@@ -9,7 +9,6 @@ Welcome to the carte wiki!
   * don't close dialog を作った影響で edit がうまく動かなくなっている…
     * 一度 don't close dialog したあと edit するとその設定がのこっちゃってるっぽい
     * You created a card successfully. Let's create next one. が出ない
-  * v0.0.27 の Task 切りだしがうまく行っていない
 
 ## スライドショー
 
