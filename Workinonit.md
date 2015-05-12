@@ -2,9 +2,7 @@ Welcome to the carte wiki!
 
 ## TODO (v1.0.0)
 
-* client のモデルを他のアプリケーションから require できるように
-  * buildscript を require 'carte-client' ではなく require('carte-client').tasks にしたい
-* スタイルをスタイルシートに切り出す
+
 * バグ
   * carte-francais がやっぱり何かおかしい
   * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
@@ -82,6 +80,8 @@ Welcome to the carte wiki!
 
 * クライアント
   * firefox でローディングアイコンがクルクル回らない
+  * client のモデルを他のアプリケーションから require できるようにし、tasks は tasks.coffee に定義するように
+  * スタイルのスタイルシート切り出し
 
 ## CHOSE NOT TO DO
 
