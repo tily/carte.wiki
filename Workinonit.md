@@ -28,6 +28,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* push 通知したい chrome, safari, firefox
 * nbsp やめたい
 * iPhone でナビバーが微妙に大きく、アイコンも上? にずれているように感じる
 * header と content の間が少しあくようになってしまったので調整する
