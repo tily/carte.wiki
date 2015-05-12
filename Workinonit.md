@@ -29,6 +29,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* models 切りだし失敗
 * push 通知したい chrome, safari, firefox
 * nbsp やめたい
 * iPhone でナビバーが微妙に大きく、アイコンも上? にずれているように感じる
