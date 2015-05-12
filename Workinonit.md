@@ -18,6 +18,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* iPhone でアイコンだけを表示するように (?)
 * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
 * carte-francais がやっぱり何かおかしい
 * models 切りだし失敗
