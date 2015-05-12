@@ -1,5 +1,9 @@
 Sorry, this page is currently in Japanese only.
 
+## v0.0.28 (2015-05-11)
+
+* クライアント
+  * v0.0.27 のバグ修正
 
 ## v0.0.27 (2015-05-11)
 
