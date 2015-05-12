@@ -1,5 +1,13 @@
 Sorry, this page is currently in Japanese only.
 
+
+## v0.0.27 (2015-05-11)
+
+* クライアント
+  * firefox でローディングアイコンがクルクル回らない
+  * client のモデルを他のアプリケーションから require できるようにし、tasks は tasks.coffee に定義するように
+  * スタイルのスタイルシート切り出し
+
 ## v0.0.26 (2015-05-10)
 
 * クライアント
