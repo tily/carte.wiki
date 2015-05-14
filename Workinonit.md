@@ -2,6 +2,7 @@ Welcome to the carte wiki!
 
 ## スライドショー
 
+* 同じページをループしてしまう？
 * fetch -> fetching のやつ、モデル側に書きたい
 * ESC で全画面をぬける
 * アイコンいまいち
