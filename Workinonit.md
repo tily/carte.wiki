@@ -2,17 +2,11 @@ Welcome to the carte wiki!
 
 ## スライドショー
 
-* glyphicon film か video または font-awesome
-* /slideshow
-  * ?sort=random&tags=
-  * hide=title
-* 前面表示
+* fetch -> fetching のやつ、モデル側に書きたい
+* ESC で全画面をぬける
+* アイコンいまいち
 * マウスオーバー or タップでメニューバーが出る
 * 左右キーで移動
-* x で普通のモードに戻る (Backbone.history.back())
-* [Clueless on preloading collection from server using Backbone.js and Tastypie - Stack Overflow](http://stackoverflow.com/questions/7336383/clueless-on-preloading-collection-from-server-using-backbone-js-and-tastypie "Clueless on preloading collection from server using Backbone.js and Tastypie - Stack Overflow")
-* http://stackoverflow.com/questions/13310581/pre-loading-backbone-collections
-* http://blog.gazler.com/blog/2012/11/19/writing-a-demo-mode-in-backbone-by-overwriting-fetch-and-save/
 * 先読みは 1 つ先まででよさそう
 * 単語カードのようなイメージ
 
