@@ -1,3 +1,4 @@
+* [隙間を埋める！フッターをウィンドウ下部に固定する3つの方法 | 株式会社LIG](http://liginc.co.jp/designer/archives/6435)
 * [.off() | jQuery API Documentation](https://api.jquery.com/off/)
 * [javascript - Are Up, Down, Left, Right Arrow KeyCodes always the same? - Stack Overflow](http://stackoverflow.com/questions/20863329/are-up-down-left-right-arrow-keycodes-always-the-same)
 * [CircleCIでDockerコンテナに対してansibleを実行しserverspecでテストをする - さよならインターネット](http://blog.kenjiskywalker.org/blog/2014/11/13/circleci-docker-ansible-serverspec/)
