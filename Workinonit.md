@@ -4,7 +4,6 @@ Welcome to the carte wiki!
 
 * フロートしたらメニューを出すか、
 * 同じページをループしてしまう？
-* fetch -> fetching のやつ、モデル側に書きたい
 * ESC で全画面をぬける
 * アイコンいまいち
 * マウスオーバー or タップでメニューバーが出る
@@ -14,6 +13,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* fetch -> fetching のやつ、モデル側に書きたい
 * iPhone でアイコンだけを表示するように (?)
 * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
 * carte-francais がやっぱり何かおかしい
