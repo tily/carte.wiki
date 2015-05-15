@@ -1,3 +1,8 @@
+## v1.0.2 (2015-05-16)
+
+* improve flash card mode (beta)
+* gzip app.js on production build
+
 ## v1.0.1 (2015-05-14)
 
 * add flash card mode (beta)
