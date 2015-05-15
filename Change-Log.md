@@ -1,3 +1,7 @@
+## v1.0.1 (2015-05-14)
+
+* add flash card mode (beta)
+
 ## v1.0.0 (2015-05-11)
 
 * fix bug on "don't close dialog", introduced at v0.0.25
