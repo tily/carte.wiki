@@ -1,3 +1,7 @@
+## v1.0.3 (2015-05-16)
+
+* disable gzip compression of app.js
+
 ## v1.0.2 (2015-05-16)
 
 * improve flash card mode (beta)
