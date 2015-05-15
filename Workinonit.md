@@ -7,8 +7,6 @@ Welcome to the carte wiki!
 * onKeyDown が残ってしまっている
 * アイコンいまいち
 * マウスオーバー or タップでメニューバーが出る
-* 左右キーで移動
-* 単語カードのようなイメージ
 
 ## TODO
 
