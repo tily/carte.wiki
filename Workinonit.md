@@ -74,6 +74,8 @@ Welcome to the carte wiki!
 
 ## DONE
 
+* add html5 cache manifest support
+
 ## CHOSE NOT TO DO
 
 * collapse 再チャレンジ
