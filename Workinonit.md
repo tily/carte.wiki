@@ -9,18 +9,22 @@ Welcome to the carte wiki!
 * iPhone でスワイプの動作の反応がなにか悪い
 * auto モードの実装
 
+## iPhone 対応
+
+* ビヨーンとならないようにする対応
+  * [iPhoneのSafariで動くWebアプリを作ったときのメモ - 星屑日記](http://yuribossa.hatenablog.com/entry/20120510/p1) これじゃダメな気が
+  * [[Web] スマートフォンのびよーんと伸びるスクロールの動きを止める方法 - YoheiM .NET](http://www.yoheim.net/blog.php?q=20120423)
+* cache.manifest 対応
+  * [hillmanov/gulp-manifest](https://github.com/hillmanov/gulp-manifest)
+  * [iPhoneで動かす業務用Webアプリ開発入門（5）：HTML5でiPhone用Webアプリをオフライン対応に (1/2) - ＠IT]
+
 ## TODO
 
 * 全ページ数のバッジが微妙に上
 * そろそろ componentWillMount とかが呼ばれるタイミングをちゃんと理解したほうがいい
 * app.js.gz を提供するようにしたい…
-* ビヨーンとならないようにする対応
-  * [iPhoneのSafariで動くWebアプリを作ったときのメモ - 星屑日記](http://yuribossa.hatenablog.com/entry/20120510/p1) これじゃダメな気が
-  * [[Web] スマートフォンのびよーんと伸びるスクロールの動きを止める方法 - YoheiM .NET](http://www.yoheim.net/blog.php?q=20120423)
 * run Rack::Dicretory ではなく run lambda でいいっぽい
-* cache.manifest 対応
-  * [hillmanov/gulp-manifest](https://github.com/hillmanov/gulp-manifest)
-  * [iPhoneで動かす業務用Webアプリ開発入門（5）：HTML5でiPhone用Webアプリをオフライン対応に (1/2) - ＠IT](http://www.atmarkit.co.jp/ait/articles/1104/18/news132.html)
+(http://www.atmarkit.co.jp/ait/articles/1104/18/news132.html)
 * fetch -> fetching のやつ、モデル側に書きたい
 * iPhone でアイコンだけを表示するように (?)
 * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
