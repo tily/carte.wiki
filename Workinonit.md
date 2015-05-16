@@ -76,6 +76,7 @@ Welcome to the carte wiki!
 
 ## CHOSE NOT TO DO
 
+* safari のデバッグツールは preference の advanced から有効にする、ページで右クリックすると inspect element がメニュー追加されている
 * collapse 再チャレンジ
 * カードの高さを設定ファイルに切り出す (?)
   * UI で設定できるようにして cookie に切り出してもいいかも
