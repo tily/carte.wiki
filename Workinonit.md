@@ -34,7 +34,6 @@ Welcome to the carte wiki!
 * develop ブランチ切る
 * iPhone で検索フォームにフォーカスすると少し拡大されてしまうの直せないか？
 * circle ci + docker でテストするようにする
-* カードを単体で表示するモード
 * phonegap で iPhone アプリ化
 * 左右ボタンで次ページ前ページ移動
 * infinite paging / autopagerize
@@ -50,6 +49,7 @@ Welcome to the carte wiki!
   * 編集履歴表示
   * show でいくつかのモードを選べるようにする (atoz, lefts, rights, を atoz,latest,順に並べられるように)
     * ここに履歴表示も含めると良さそう
+    * カードを単体で大きく表示するのも
   * タグ一覧
   * タグリネーム
   * エクスポート
