@@ -5,6 +5,7 @@ Welcome to the carte wiki!
 * 同じページをループしてしまう？
 * onKeyDown が残ってしまっている
 * auto/hide を変えただけで cards を fetch してしまう
+* run Rack::Dicretory ではなく run lambda でいいっぽい
 
 ## TODO
 
