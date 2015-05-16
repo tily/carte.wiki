@@ -21,6 +21,7 @@ Welcome to the carte wiki!
 * bug
 
 * ops
+  * develop ブランチ切る
   * circle ci + docker でテストするようにする
   * クライアントサイドのテストも書きたい
 * 全ページ数のバッジが微妙に上
@@ -36,7 +37,6 @@ Welcome to the carte wiki!
 * nbsp やめたい
 * iPhone でナビバーが微妙に大きく、アイコンも上? にずれているように感じる
 * 500 エラーおきたときもエラー発生させたい
-* develop ブランチ切る
 * iPhone で検索フォームにフォーカスすると少し拡大されてしまうの直せないか？
 * phonegap で iPhone アプリ化
 * 左右ボタンで次ページ前ページ移動
