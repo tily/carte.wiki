@@ -24,8 +24,6 @@ Welcome to the carte wiki!
 * 全ページ数のバッジが微妙に上
 * そろそろ componentWillMount とかが呼ばれるタイミングをちゃんと理解したほうがいい
 * app.js.gz を提供するようにしたい…
-* run Rack::Dicretory ではなく run lambda でいいっぽい
-(http://www.atmarkit.co.jp/ait/articles/1104/18/news132.html)
 * fetch -> fetching のやつ、モデル側に書きたい
 * iPhone でアイコンだけを表示するように (?)
 * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
