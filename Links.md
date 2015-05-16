@@ -1,3 +1,4 @@
+* [HTML5 で作る iPhone ローカル Web アプリ入門 – OTCHY.NET](http://www.otchy.net/20111122/html5-iphone-local-webapp/#ac)
 * [#3 「あまりApplication cache（cache manifest）のことを甘く見ない方がいい」 Advent Calendar 2012 | tech.kayac.com - KAYAC engineers' blog](http://tech.kayac.com/archive/application-cache-cache-manifest-advent-calendar-2012.html)
 * [Peer Dependencies](http://blog.nodejs.org/2013/02/07/peer-dependencies/)
 * [隙間を埋める！フッターをウィンドウ下部に固定する3つの方法 | 株式会社LIG](http://liginc.co.jp/designer/archives/6435)
