@@ -29,7 +29,6 @@ Welcome to the carte wiki!
 * push 通知したい chrome, safari, firefox
 * nbsp やめたい
 * iPhone でナビバーが微妙に大きく、アイコンも上? にずれているように感じる
-* header と content の間が少しあくようになってしまったので調整する
 * クライアントサイドのテストも書きたい
 * 500 エラーおきたときもエラー発生させたい
 * develop ブランチ切る
