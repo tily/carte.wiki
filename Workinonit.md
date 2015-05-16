@@ -73,8 +73,6 @@ Welcome to the carte wiki!
 
 ## DONE
 
-* don't close dialog を作った影響で edit がうまく動かなくなっていたバグを修正
-
 ## CHOSE NOT TO DO
 
 * collapse 再チャレンジ
