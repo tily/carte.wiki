@@ -1,3 +1,7 @@
+## v1.0.5 (2015-05-16)
+
+* fix bug in html5 cache manifest support
+
 ## v1.0.4 (2015-05-16)
 
 * add html5 cache manifest support
