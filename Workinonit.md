@@ -15,9 +15,6 @@ Welcome to the carte wiki!
 * ビヨーンとならないようにする対応
   * [iPhoneのSafariで動くWebアプリを作ったときのメモ - 星屑日記](http://yuribossa.hatenablog.com/entry/20120510/p1) これじゃダメな気が
   * [[Web] スマートフォンのびよーんと伸びるスクロールの動きを止める方法 - YoheiM .NET](http://www.yoheim.net/blog.php?q=20120423)
-* cache.manifest 対応
-  * [hillmanov/gulp-manifest](https://github.com/hillmanov/gulp-manifest)
-  * [iPhoneで動かす業務用Webアプリ開発入門（5）：HTML5でiPhone用Webアプリをオフライン対応に (1/2) - ＠IT]
 
 ## TODO
 
