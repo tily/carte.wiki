@@ -8,6 +8,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* app.js.gz を提供するようにしたい…
 * ビヨーンとならないようにする対応
   * [iPhoneのSafariで動くWebアプリを作ったときのメモ - 星屑日記](http://yuribossa.hatenablog.com/entry/20120510/p1) これじゃダメな気が
 * run Rack::Dicretory ではなく run lambda でいいっぽい
