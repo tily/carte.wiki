@@ -1,3 +1,4 @@
+* [[HTML5] アプリケーションキャッシュの使い方 | WebTecNote](http://tenderfeel.xsrv.jp/html-xhtml/html5-html-xhtml/1172/)
 * [CoffeeScript - Gulp でタスクを並列/直列処理する - Qiita](http://qiita.com/naoiwata/items/4c82140a5fb5d7bdb3f8)
 * [HTML5 で作る iPhone ローカル Web アプリ入門 – OTCHY.NET](http://www.otchy.net/20111122/html5-iphone-local-webapp/#ac)
 * [#3 「あまりApplication cache（cache manifest）のことを甘く見ない方がいい」 Advent Calendar 2012 | tech.kayac.com - KAYAC engineers' blog](http://tech.kayac.com/archive/application-cache-cache-manifest-advent-calendar-2012.html)
