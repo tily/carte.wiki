@@ -18,6 +18,11 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* bug
+
+* ops
+  * circle ci + docker でテストするようにする
+  * クライアントサイドのテストも書きたい
 * 全ページ数のバッジが微妙に上
 * そろそろ componentWillMount とかが呼ばれるタイミングをちゃんと理解したほうがいい
 * app.js.gz を提供するようにしたい…
@@ -27,13 +32,12 @@ Welcome to the carte wiki!
 * carte-francais がやっぱり何かおかしい
 * models 切りだし失敗
 * push 通知したい chrome, safari, firefox
+  * faye/websocket を sinatra に組み込むのをやってみたい
 * nbsp やめたい
 * iPhone でナビバーが微妙に大きく、アイコンも上? にずれているように感じる
-* クライアントサイドのテストも書きたい
 * 500 エラーおきたときもエラー発生させたい
 * develop ブランチ切る
 * iPhone で検索フォームにフォーカスすると少し拡大されてしまうの直せないか？
-* circle ci + docker でテストするようにする
 * phonegap で iPhone アプリ化
 * 左右ボタンで次ページ前ページ移動
 * infinite paging / autopagerize
