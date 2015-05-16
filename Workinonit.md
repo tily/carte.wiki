@@ -38,7 +38,6 @@ Welcome to the carte wiki!
 * iPhone でナビバーが微妙に大きく、アイコンも上? にずれているように感じる
 * 500 エラーおきたときもエラー発生させたい
 * iPhone で検索フォームにフォーカスすると少し拡大されてしまうの直せないか？
-* phonegap で iPhone アプリ化
 * 左右ボタンで次ページ前ページ移動
 * infinite paging / autopagerize
 * 背景色、文字色カスタマイズ (ヘッダ部分、カード内、カード外)
@@ -95,6 +94,7 @@ Welcome to the carte wiki!
   * 普通に tumblr とか gyazo の画像 URL を貼るでいいんじゃないか…
 * ページネートのところのページ数のところの幅を設定ファイルに切り出す
 * タイトルにルビをつけたい
+* phonegap で iPhone アプリ化
 
 ## MEMO
 
