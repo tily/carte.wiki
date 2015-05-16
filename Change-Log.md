@@ -1,6 +1,10 @@
+## v1.0.4 (2015-05-16)
+
+* add html5 cache manifest support
+
 ## v1.0.3 (2015-05-16)
 
-* disable gzip compression of app.js
+* disable gzip compression of app.js (didn't work well on heroku)
 
 ## v1.0.2 (2015-05-16)
 
