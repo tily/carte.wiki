@@ -11,6 +11,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* 全ページ数のバッジが微妙に上
 * そろそろ componentWillMount とかが呼ばれるタイミングをちゃんと理解したほうがいい
 * app.js.gz を提供するようにしたい…
 * ビヨーンとならないようにする対応
@@ -93,6 +94,15 @@ Welcome to the carte wiki!
 * タイトルにルビをつけたい
 
 ## MEMO
+
+* / で public ディレクトリと index.html を配信するやつ、Rack::Static を use すればよくて run Rack::Directory.new ではなく run lambda {} でよかったので直した
+
+```
+map('/') do
+  use Rack::Static, urls: [""], root: $config['root_dir'], index: $config['html_path']
+  run lambda {}
+end
+```
 
 * brew services list/start/stop 便利
 * brew update で brew 自体の更新、brew upgrade mongodb とかでパッケージの更新
