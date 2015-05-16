@@ -7,6 +7,7 @@ Welcome to the carte wiki!
 * auto/hide を変えただけで cards を fetch してしまう
 * iPhone で正常に次/前に行かない
 * iPhone でスワイプの動作の反応がなにか悪い
+* auto モードの実装
 
 ## TODO
 
