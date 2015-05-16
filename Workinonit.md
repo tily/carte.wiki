@@ -9,6 +9,7 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* そろそろ componentWillMount とかが呼ばれるタイミングをちゃんと理解したほうがいい
 * app.js.gz を提供するようにしたい…
 * ビヨーンとならないようにする対応
   * [iPhoneのSafariで動くWebアプリを作ったときのメモ - 星屑日記](http://yuribossa.hatenablog.com/entry/20120510/p1) これじゃダメな気が
