@@ -1,3 +1,4 @@
+* [#3 「あまりApplication cache（cache manifest）のことを甘く見ない方がいい」 Advent Calendar 2012 | tech.kayac.com - KAYAC engineers' blog](http://tech.kayac.com/archive/application-cache-cache-manifest-advent-calendar-2012.html)
 * [Peer Dependencies](http://blog.nodejs.org/2013/02/07/peer-dependencies/)
 * [隙間を埋める！フッターをウィンドウ下部に固定する3つの方法 | 株式会社LIG](http://liginc.co.jp/designer/archives/6435)
 * [.off() | jQuery API Documentation](https://api.jquery.com/off/)
