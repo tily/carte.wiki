@@ -5,12 +5,14 @@ Welcome to the carte wiki!
 * 同じページをループしてしまう？
 * onKeyDown が残ってしまっている
 * auto/hide を変えただけで cards を fetch してしまう
+* iphone でいろいろうまく動かない
 
 ## TODO
 
 * app.js.gz を提供するようにしたい…
 * ビヨーンとならないようにする対応
   * [iPhoneのSafariで動くWebアプリを作ったときのメモ - 星屑日記](http://yuribossa.hatenablog.com/entry/20120510/p1) これじゃダメな気が
+  * [[Web] スマートフォンのびよーんと伸びるスクロールの動きを止める方法 - YoheiM .NET](http://www.yoheim.net/blog.php?q=20120423)
 * run Rack::Dicretory ではなく run lambda でいいっぽい
 * cache.manifest 対応
   * [hillmanov/gulp-manifest](https://github.com/hillmanov/gulp-manifest)
