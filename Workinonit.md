@@ -5,10 +5,12 @@ Welcome to the carte wiki!
 * 同じページをループしてしまう？
 * onKeyDown が残ってしまっている
 * auto/hide を変えただけで cards を fetch してしまう
-* run Rack::Dicretory ではなく run lambda でいいっぽい
 
 ## TODO
 
+* run Rack::Dicretory ではなく run lambda でいいっぽい
+* cache.manifest 対応
+  * [hillmanov/gulp-manifest](https://github.com/hillmanov/gulp-manifest)
 * fetch -> fetching のやつ、モデル側に書きたい
 * iPhone でアイコンだけを表示するように (?)
 * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
