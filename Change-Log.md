@@ -1,7 +1,7 @@
 ## v1.0.7 (2015-05-18)
 
 * improve flash card mode
-  * prevent vertical scroll
+  * prevent vertical scroll on iPhone
 
 ## v1.0.6 (2015-05-17)
 
