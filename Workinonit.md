@@ -15,6 +15,7 @@ Welcome to the carte wiki!
 * ビヨーンとならないようにする対応
   * [iPhoneのSafariで動くWebアプリを作ったときのメモ - 星屑日記](http://yuribossa.hatenablog.com/entry/20120510/p1) これじゃダメな気が
   * [[Web] スマートフォンのびよーんと伸びるスクロールの動きを止める方法 - YoheiM .NET](http://www.yoheim.net/blog.php?q=20120423)
+* WebClip モードのアプリ起動時の画像を指定できるようにする
 
 ## TODO
 
