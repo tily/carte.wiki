@@ -22,6 +22,7 @@ Welcome to the carte wiki!
 * bug
 
 * ops
+  * gulp watch で差分コンパイル時に cache manifest も更新するようにしたい
   * develop ブランチ切る
   * circle ci + docker でテストするようにする
   * クライアントサイドのテストも書きたい
