@@ -1,3 +1,5 @@
+* [Touch device, Single and Double Tap Events handler jQuery/Javascript? - Stack Overflow](http://stackoverflow.com/questions/24058241/touch-device-single-and-double-tap-events-handler-jquery-javascript)
+  * これを参考にダブルタップを実装した
 * [[HTML5] アプリケーションキャッシュの使い方 | WebTecNote](http://tenderfeel.xsrv.jp/html-xhtml/html5-html-xhtml/1172/)
 * [CoffeeScript - Gulp でタスクを並列/直列処理する - Qiita](http://qiita.com/naoiwata/items/4c82140a5fb5d7bdb3f8)
 * [HTML5 で作る iPhone ローカル Web アプリ入門 – OTCHY.NET](http://www.otchy.net/20111122/html5-iphone-local-webapp/#ac)
