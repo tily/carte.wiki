@@ -1,3 +1,7 @@
+## v1.0.6 (2015-05-17)
+
+* improve flash card mode
+
 ## v1.0.5 (2015-05-16)
 
 * fix bug in html5 cache manifest support
