@@ -20,6 +20,8 @@ Welcome to the carte wiki!
 
 ## TODO
 
+* refactoring
+  * FlashWrapper で react-bootstrap の overlay-mixin を使うようにする (componentWillReceiveProps ではなく componentDidUpdate が使われるようになる)
 * bug
 
 * ops
