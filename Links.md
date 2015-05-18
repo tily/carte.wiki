@@ -1,3 +1,4 @@
+* [javascript - Event.target.classname only first class - Stack Overflow](http://stackoverflow.com/questions/11606897/event-target-classname-only-first-class)
 * [Touch device, Single and Double Tap Events handler jQuery/Javascript? - Stack Overflow](http://stackoverflow.com/questions/24058241/touch-device-single-and-double-tap-events-handler-jquery-javascript)
   * これを参考にダブルタップを実装した
 * [[HTML5] アプリケーションキャッシュの使い方 | WebTecNote](http://tenderfeel.xsrv.jp/html-xhtml/html5-html-xhtml/1172/)
