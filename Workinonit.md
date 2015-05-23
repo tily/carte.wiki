@@ -1,25 +1,9 @@
 Welcome to the carte wiki!
 
-## スライドショー
-
-* 同じページをループしてしまう？
-* onKeyDown が残ってしまっている
-* auto/hide を変えただけで cards を fetch してしまう
-* iPhone で正常に次/前に行かない
-* iPhone でスワイプの動作の反応がなにか悪い
-* auto モードの実装
-
-## iPhone 対応
-
-* フォームがズームしないようにする対応
-* ビヨーンとならないようにする対応
-  * [iPhoneのSafariで動くWebアプリを作ったときのメモ - 星屑日記](http://yuribossa.hatenablog.com/entry/20120510/p1) これじゃダメな気が
-  * [[Web] スマートフォンのびよーんと伸びるスクロールの動きを止める方法 - YoheiM .NET](http://www.yoheim.net/blog.php?q=20120423)
-  * このへん、イベントの伝搬が微妙に分かっていないので、もう少し勉強したい
-* WebClip モードのアプリ起動時の画像を指定できるようにする
-
-## TODO
-
+* スライドショー
+  * auto/hide を変えただけで cards を fetch してしまう
+* iPhone
+  * WebClip モードのアプリ起動時の画像を指定できるようにする
 * refactoring
   * FlashWrapper で react-bootstrap の overlay-mixin を使うようにする (componentWillReceiveProps ではなく componentDidUpdate が使われるようになる)
 * bug
