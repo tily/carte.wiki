@@ -1,3 +1,7 @@
+## v1.0.8 (2015-05-23)
+
+* show card in contexts (A to Z, Latest, Detail, History)
+
 ## v1.0.7 (2015-05-18)
 
 * improve flash card mode
