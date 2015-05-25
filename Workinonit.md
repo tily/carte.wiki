@@ -7,14 +7,12 @@ Welcome to the carte wiki!
 * refactoring
   * FlashWrapper で react-bootstrap の overlay-mixin を使うようにする (componentWillReceiveProps ではなく componentDidUpdate が使われるようになる)
 * bug
-  * コンテキストモードのリンクがエスケープされていない
   * 手記 #2 の履歴が見れない
 * ops
   * gulp watch で差分コンパイル時に cache manifest も更新するようにしたい
   * develop ブランチ切る
   * circle ci + docker でテストするようにする
   * クライアントサイドのテストも書きたい
-* 全ページ数のバッジが微妙に上
 * そろそろ componentWillMount とかが呼ばれるタイミングをちゃんと理解したほうがいい
 * app.js.gz を提供するようにしたい…
 * fetch -> fetching のやつ、モデル側に書きたい
@@ -61,6 +59,7 @@ Welcome to the carte wiki!
 ## DONE
 
 * fix bug: escape title in url
+* fix total_entries style
 
 ## CHOSE NOT TO DO
 
