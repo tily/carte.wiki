@@ -22,8 +22,6 @@ Welcome to the carte wiki!
 * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
 * carte-francais がやっぱり何かおかしい
 * models 切りだし失敗
-* push 通知したい chrome, safari, firefox
-  * faye/websocket を sinatra に組み込むのをやってみたい
 * nbsp やめたい
 * iPhone でナビバーが微妙に大きく、アイコンも上? にずれているように感じる
 * 500 エラーおきたときもエラー発生させたい
@@ -66,6 +64,9 @@ Welcome to the carte wiki!
 
 ## CHOSE NOT TO DO
 
+* push 通知したい chrome, safari, firefox
+  * faye/websocket を sinatra に組み込むのをやってみたい
+    * IFTTT でとりあえず通知くるようになったのでいいや
 * safari のデバッグツールは preference の advanced から有効にする、ページで右クリックすると inspect element がメニュー追加されている
 * collapse 再チャレンジ
 * カードの高さを設定ファイルに切り出す (?)
