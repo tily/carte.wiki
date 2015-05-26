@@ -1,3 +1,5 @@
+* [$pull ? MongoDB Manual 3.0.3](http://docs.mongodb.org/manual/reference/operator/update/pull/ "$pull ? MongoDB Manual 3.0.3")
+* [ruby - With Mongoid, can I &quot;update_all&quot; to push a value onto an array field for multiple entries at once? - Stack Overflow](http://stackoverflow.com/questions/9637728/with-mongoid-can-i-update-all-to-push-a-value-onto-an-array-field-for-multipl "ruby - With Mongoid, can I &quot;update_all&quot; to push a value onto an array field for multiple entries at once? - Stack Overflow")
 * [javascript - Event.target.classname only first class - Stack Overflow](http://stackoverflow.com/questions/11606897/event-target-classname-only-first-class)
 * [Touch device, Single and Double Tap Events handler jQuery/Javascript? - Stack Overflow](http://stackoverflow.com/questions/24058241/touch-device-single-and-double-tap-events-handler-jquery-javascript)
   * これを参考にダブルタップを実装した
