@@ -52,6 +52,7 @@ Welcome to the carte wiki!
 
 ## DONE
 
+* list and edit tags
 * fix bug: escape title in url
 * fix total_entries style
 
