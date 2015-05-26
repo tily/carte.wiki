@@ -1,5 +1,8 @@
 Welcome to the carte wiki!
 
+* PUT tag/:name.json のサーバー側のバリデーション
+* 全ページ数のリンクにフロートしたときの挙動、微妙
+* タグのスタイル微妙
 * スライドショー
   * auto/hide を変えただけで cards を fetch してしまう
   * リファクタリング、slideshow -> flash
@@ -52,9 +55,7 @@ Welcome to the carte wiki!
 
 ## DONE
 
-* list and edit tags
-* fix bug: escape title in url
-* fix total_entries style
+
 
 ## CHOSE NOT TO DO
 
