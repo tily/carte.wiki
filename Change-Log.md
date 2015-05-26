@@ -1,3 +1,9 @@
+## v1.0.9 (2015-05-26)
+
+* list and edit tags
+* fix bug: escape title in url
+* fix total_entries style
+
 ## v1.0.8 (2015-05-23)
 
 * show card in contexts (A to Z, Latest, Detail, History)
