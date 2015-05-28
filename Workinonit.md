@@ -1,17 +1,21 @@
 Welcome to the carte wiki!
 
+* タグ系
+  * タグ一覧のスタイル微妙
+  * タグのスタイルもう少し分かりやすく
+  * 検索フォームおよび作成・編集画面でのタグ補完
+  * タグ検索の画面から作成したときは、あらかじめタグが入力された状態にしておく
+* infinite paging / autopagerize
+* もっとアプリっぽくする？
 * PUT tag/:name.json のサーバー側のバリデーション
 * 全ページ数のリンクにフロートしたときの挙動、微妙
-* タグのスタイル微妙
 * スライドショー
   * auto/hide を変えただけで cards を fetch してしまう
-  * リファクタリング、slideshow -> flash
 * iPhone
   * WebClip モードのアプリ起動時の画像を指定できるようにする
-* refactoring
-  * FlashWrapper で react-bootstrap の overlay-mixin を使うようにする (componentWillReceiveProps ではなく componentDidUpdate が使われるようになる)
 * bug
   * 手記 #2 の履歴が見れない
+  * history のタイトルまちがってる
 * ops
   * gulp watch で差分コンパイル時に cache manifest も更新するようにしたい
   * develop ブランチ切る
@@ -29,19 +33,15 @@ Welcome to the carte wiki!
   * 上のずれているように感じているのは safari アプリのフレームがあるからっぽい
 * 500 エラーおきたときもエラー発生させたい
 * 左右ボタンで次ページ前ページ移動
-* infinite paging / autopagerize
 * 背景色、文字色カスタマイズ (ヘッダ部分、カード内、カード外)
+  * 画像つかえるようにするのもいいな
+  * 背景色を CSS で水玉にしたい
 * クライアント
   * component に必要な props を定義する
 * ちょっとした改善
   * タグが多すぎ、長すぎだと表示が乱れる
   * タイトルが長い場合に、タグの表示が下に寄ってしまうことあり
 * 新機能
-  * タグ系
-    * タグのスタイルもう少し分かりやすく
-    * 検索フォームおよび作成・編集画面でのタグ補完
-    * タグ一覧
-    * タグリネーム、タグ削除
   * かんばんモード
   * エクスポート
     * pdic 1 行形式？
@@ -55,10 +55,11 @@ Welcome to the carte wiki!
 
 ## DONE
 
-
+* refactoring: adapt client/views/flash to OverlayMixin (react-bootstrap)
 
 ## CHOSE NOT TO DO
 
+* タグ削除 (ACL できてからかな)
 * 下書き機能
   * 作成・更新しても上のほうにあがってこないモード
 * クイズモード
