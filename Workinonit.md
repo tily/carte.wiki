@@ -1,8 +1,6 @@
 Welcome to the carte wiki!
 
 * カードの高さ切り出し
-* [[]] で Wiki ページみたいにリンクできるようにしたい
-  * [[*hoge*]] が <a><em>hoge</em></a> になってしまう [[]] の中身にはタグは含まれていてはならない
 * タグ系
   * PUT /tags/:name について API ドキュメントへ反映
   * タグ一覧のスタイル微妙
@@ -60,6 +58,7 @@ Welcome to the carte wiki!
 
 ## DONE
 
+* card link with [[]]
 * refactoring: adapt client/views/flash to OverlayMixin (react-bootstrap)
 
 ## CHOSE NOT TO DO
