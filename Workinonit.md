@@ -1,6 +1,10 @@
 Welcome to the carte wiki!
 
+* カードの高さ切り出し
+* [[]] で Wiki ページみたいにリンクできるようにしたい
+  * [[*hoge*]] が <a><em>hoge</em></a> になってしまう [[]] の中身にはタグは含まれていてはならない
 * タグ系
+  * PUT /tags/:name について API ドキュメントへ反映
   * タグ一覧のスタイル微妙
   * タグのスタイルもう少し分かりやすく
   * 検索フォームおよび作成・編集画面でのタグ補完
@@ -23,6 +27,7 @@ Welcome to the carte wiki!
   * クライアントサイドのテストも書きたい
 * そろそろ componentWillMount とかが呼ばれるタイミングをちゃんと理解したほうがいい
 * app.js.gz を提供するようにしたい…
+  * rack-gzip-file を使う
 * fetch -> fetching のやつ、モデル側に書きたい
 * iPhone でアイコンだけを表示するように (?)
 * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
