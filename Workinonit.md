@@ -58,9 +58,6 @@ Welcome to the carte wiki!
 
 ## DONE
 
-* gzip app.js
-* card link with [[]]
-* refactoring: adapt client/views/flash to OverlayMixin (react-bootstrap)
 
 ## CHOSE NOT TO DO
 
