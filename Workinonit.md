@@ -24,8 +24,6 @@ Welcome to the carte wiki!
   * circle ci + docker でテストするようにする
   * クライアントサイドのテストも書きたい
 * そろそろ componentWillMount とかが呼ばれるタイミングをちゃんと理解したほうがいい
-* app.js.gz を提供するようにしたい…
-  * rack-gzip-file を使う
 * fetch -> fetching のやつ、モデル側に書きたい
 * iPhone でアイコンだけを表示するように (?)
 * force reload せずに #hoge(存在しない) -> #hogeb(存在する) に遷移させようとしても 404 のままになってしまう
