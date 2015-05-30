@@ -1,3 +1,4 @@
+* [Ruby - Rack応用 - HTTP圧縮エンコーディング最適化 - Qiita](http://qiita.com/higuma/items/9b841aca5f3d58a2b5aa)
 * [$pull ? MongoDB Manual 3.0.3](http://docs.mongodb.org/manual/reference/operator/update/pull/ "$pull ? MongoDB Manual 3.0.3")
 * [ruby - With Mongoid, can I &quot;update_all&quot; to push a value onto an array field for multiple entries at once? - Stack Overflow](http://stackoverflow.com/questions/9637728/with-mongoid-can-i-update-all-to-push-a-value-onto-an-array-field-for-multipl "ruby - With Mongoid, can I &quot;update_all&quot; to push a value onto an array field for multiple entries at once? - Stack Overflow")
 * [javascript - Event.target.classname only first class - Stack Overflow](http://stackoverflow.com/questions/11606897/event-target-classname-only-first-class)
