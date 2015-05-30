@@ -1,5 +1,6 @@
 Welcome to the carte wiki!
 
+* infinite paging / autopagerize
 * カードの高さ切り出し
 * タグ系
   * PUT /tags/:name について API ドキュメントへ反映
@@ -7,7 +8,6 @@ Welcome to the carte wiki!
   * タグのスタイルもう少し分かりやすく
   * 検索フォームおよび作成・編集画面でのタグ補完
   * タグ検索の画面から作成したときは、あらかじめタグが入力された状態にしておく
-* infinite paging / autopagerize
 * もっとアプリっぽくする？
 * PUT tag/:name.json のサーバー側のバリデーション
 * 全ページ数のリンクにフロートしたときの挙動、微妙
@@ -55,7 +55,6 @@ Welcome to the carte wiki!
   * ガチな pjax 対応 (twitter card とか対応できる)
 
 ## DONE
-
 
 ## CHOSE NOT TO DO
 
