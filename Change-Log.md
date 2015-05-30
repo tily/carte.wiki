@@ -1,3 +1,9 @@
+## v1.0.10 (2015-05-30)
+
+* gzip app.js
+* card link with [[]]
+* refactoring: adapt client/views/flash to OverlayMixin (react-bootstrap)
+
 ## v1.0.9 (2015-05-26)
 
 * list and edit tags
